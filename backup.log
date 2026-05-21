@@ -1,0 +1,672 @@
+2026-05-19 19:03:06,244 - DEBUG - Détail technique utile en développement
+2026-05-19 19:03:06,245 - INFO - Backup démarré sur le dossier source/
+2026-05-19 19:03:06,245 - WARNING - Le dossier backups/ n'existait pas, création automatique
+2026-05-19 19:03:06,246 - ERROR - Impossible de lire le fichier config.txt
+2026-05-19 19:03:06,246 - CRITICAL - Espace disque insuffisante -backup annulé
+2026-05-19 23:44:34,021 - DEBUG - Détail technique utile en développement
+2026-05-19 23:44:34,028 - INFO - Backup démarré sur le dossier source/
+2026-05-19 23:44:34,029 - WARNING - Le dossier backups/ n'existait pas, création automatique
+2026-05-19 23:44:34,029 - ERROR - Impossible de lire le fichier config.txt
+2026-05-19 23:44:34,030 - CRITICAL - Espace disque insuffisante -backup annulé
+2026-05-19 23:45:18,189 - INFO - Backup créé : F:\automation\backup_projet\backups\sognane_backup_2026-05-19_23-45-17.zip (0.40 KB)
+2026-05-20 20:16:38,872 - INFO - Backup démarré sur le dossier source/
+2026-05-20 20:16:38,882 - INFO - Backup créé : F:\automation\backup_projet\backups\sognane_backup_2026-05-20_20-16-38.zip (0.40 KB)
+2026-05-20 20:16:38,884 - DEBUG - Changing event name from creating-client-class.iot-data to creating-client-class.iot-data-plane
+2026-05-20 20:16:38,892 - DEBUG - Changing event name from before-call.apigateway to before-call.api-gateway
+2026-05-20 20:16:38,897 - DEBUG - Changing event name from request-created.machinelearning.Predict to request-created.machine-learning.Predict
+2026-05-20 20:16:38,900 - DEBUG - Changing event name from before-parameter-build.autoscaling.CreateLaunchConfiguration to before-parameter-build.auto-scaling.CreateLaunchConfiguration
+2026-05-20 20:16:38,901 - DEBUG - Changing event name from before-parameter-build.route53 to before-parameter-build.route-53
+2026-05-20 20:16:38,905 - DEBUG - Changing event name from request-created.cloudsearchdomain.Search to request-created.cloudsearch-domain.Search
+2026-05-20 20:16:38,914 - DEBUG - Changing event name from docs.*.autoscaling.CreateLaunchConfiguration.complete-section to docs.*.auto-scaling.CreateLaunchConfiguration.complete-section
+2026-05-20 20:16:38,917 - DEBUG - Changing event name from before-parameter-build.logs.CreateExportTask to before-parameter-build.cloudwatch-logs.CreateExportTask
+2026-05-20 20:16:38,920 - DEBUG - Changing event name from docs.*.logs.CreateExportTask.complete-section to docs.*.cloudwatch-logs.CreateExportTask.complete-section
+2026-05-20 20:16:38,923 - DEBUG - Changing event name from before-parameter-build.cloudsearchdomain.Search to before-parameter-build.cloudsearch-domain.Search
+2026-05-20 20:16:38,930 - DEBUG - Changing event name from docs.*.cloudsearchdomain.Search.complete-section to docs.*.cloudsearch-domain.Search.complete-section
+2026-05-20 20:16:39,177 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\endpoints.json
+2026-05-20 20:16:39,252 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\sdk-default-configuration.json
+2026-05-20 20:16:39,253 - DEBUG - Event choose-service-name: calling handler <function handle_service_name_alias at 0x000002539D647480>
+2026-05-20 20:16:40,187 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.json.gz
+2026-05-20 20:16:40,250 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.sdk-extras.json
+2026-05-20 20:16:40,471 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\endpoint-rule-set-1.json.gz
+2026-05-20 20:16:40,493 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\partitions.json
+2026-05-20 20:16:40,498 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_post at 0x000002539D56F060>
+2026-05-20 20:16:40,498 - DEBUG - Event creating-client-class.s3: calling handler <function lazy_call.<locals>._handler at 0x000002539D6E0300>
+2026-05-20 20:16:40,511 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_url at 0x000002539D56EDA0>
+2026-05-20 20:16:40,515 - DEBUG - Setting s3 timeout as (60, 60)
+2026-05-20 20:16:40,547 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\_retry.json
+2026-05-20 20:16:40,548 - DEBUG - Registering retry handlers for service: s3
+2026-05-20 20:16:40,549 - DEBUG - Registering S3 region redirector handler
+2026-05-20 20:16:40,549 - DEBUG - Registering S3Express Identity Resolver
+2026-05-20 20:16:40,550 - INFO - Backup démarré sur le dossier source/
+2026-05-20 20:16:40,586 - INFO - Backup créé : F:\automation\backup_projet\backups\sognane_backup_2026-05-20_20-16-40.zip (0.40 KB)
+2026-05-20 20:17:19,535 - INFO - Backup démarré sur le dossier source/
+2026-05-20 20:17:19,542 - INFO - Backup créé : F:\automation\backup_projet\backups\sognane_backup_2026-05-20_20-17-19.zip (0.40 KB)
+2026-05-20 20:17:19,545 - DEBUG - Changing event name from creating-client-class.iot-data to creating-client-class.iot-data-plane
+2026-05-20 20:17:19,551 - DEBUG - Changing event name from before-call.apigateway to before-call.api-gateway
+2026-05-20 20:17:19,554 - DEBUG - Changing event name from request-created.machinelearning.Predict to request-created.machine-learning.Predict
+2026-05-20 20:17:19,559 - DEBUG - Changing event name from before-parameter-build.autoscaling.CreateLaunchConfiguration to before-parameter-build.auto-scaling.CreateLaunchConfiguration
+2026-05-20 20:17:19,559 - DEBUG - Changing event name from before-parameter-build.route53 to before-parameter-build.route-53
+2026-05-20 20:17:19,561 - DEBUG - Changing event name from request-created.cloudsearchdomain.Search to request-created.cloudsearch-domain.Search
+2026-05-20 20:17:19,563 - DEBUG - Changing event name from docs.*.autoscaling.CreateLaunchConfiguration.complete-section to docs.*.auto-scaling.CreateLaunchConfiguration.complete-section
+2026-05-20 20:17:19,574 - DEBUG - Changing event name from before-parameter-build.logs.CreateExportTask to before-parameter-build.cloudwatch-logs.CreateExportTask
+2026-05-20 20:17:19,578 - DEBUG - Changing event name from docs.*.logs.CreateExportTask.complete-section to docs.*.cloudwatch-logs.CreateExportTask.complete-section
+2026-05-20 20:17:19,579 - DEBUG - Changing event name from before-parameter-build.cloudsearchdomain.Search to before-parameter-build.cloudsearch-domain.Search
+2026-05-20 20:17:19,579 - DEBUG - Changing event name from docs.*.cloudsearchdomain.Search.complete-section to docs.*.cloudsearch-domain.Search.complete-section
+2026-05-20 20:17:19,662 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\endpoints.json
+2026-05-20 20:17:19,702 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\sdk-default-configuration.json
+2026-05-20 20:17:19,703 - DEBUG - Event choose-service-name: calling handler <function handle_service_name_alias at 0x00000124A3E673D0>
+2026-05-20 20:17:19,908 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.json.gz
+2026-05-20 20:17:19,935 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.sdk-extras.json
+2026-05-20 20:17:20,144 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\endpoint-rule-set-1.json.gz
+2026-05-20 20:17:20,161 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\partitions.json
+2026-05-20 20:17:20,164 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_post at 0x00000124A3D8EFB0>
+2026-05-20 20:17:20,164 - DEBUG - Event creating-client-class.s3: calling handler <function lazy_call.<locals>._handler at 0x00000124A3F18040>
+2026-05-20 20:17:20,175 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_url at 0x00000124A3D8ECF0>
+2026-05-20 20:17:20,180 - DEBUG - Setting s3 timeout as (60, 60)
+2026-05-20 20:17:20,191 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\_retry.json
+2026-05-20 20:17:20,193 - DEBUG - Registering retry handlers for service: s3
+2026-05-20 20:17:20,193 - DEBUG - Registering S3 region redirector handler
+2026-05-20 20:17:20,194 - DEBUG - Registering S3Express Identity Resolver
+2026-05-20 20:17:20,195 - INFO - Backup démarré sur le dossier source/
+2026-05-20 20:17:20,200 - INFO - Backup créé : F:\automation\backup_projet\backups\sognane_backup_2026-05-20_20-17-20.zip (0.40 KB)
+2026-05-20 20:37:47,451 - DEBUG - Changing event name from creating-client-class.iot-data to creating-client-class.iot-data-plane
+2026-05-20 20:37:47,496 - DEBUG - Changing event name from before-call.apigateway to before-call.api-gateway
+2026-05-20 20:37:47,498 - DEBUG - Changing event name from request-created.machinelearning.Predict to request-created.machine-learning.Predict
+2026-05-20 20:37:47,502 - DEBUG - Changing event name from before-parameter-build.autoscaling.CreateLaunchConfiguration to before-parameter-build.auto-scaling.CreateLaunchConfiguration
+2026-05-20 20:37:47,504 - DEBUG - Changing event name from before-parameter-build.route53 to before-parameter-build.route-53
+2026-05-20 20:37:47,509 - DEBUG - Changing event name from request-created.cloudsearchdomain.Search to request-created.cloudsearch-domain.Search
+2026-05-20 20:37:47,514 - DEBUG - Changing event name from docs.*.autoscaling.CreateLaunchConfiguration.complete-section to docs.*.auto-scaling.CreateLaunchConfiguration.complete-section
+2026-05-20 20:37:47,521 - DEBUG - Changing event name from before-parameter-build.logs.CreateExportTask to before-parameter-build.cloudwatch-logs.CreateExportTask
+2026-05-20 20:37:47,521 - DEBUG - Changing event name from docs.*.logs.CreateExportTask.complete-section to docs.*.cloudwatch-logs.CreateExportTask.complete-section
+2026-05-20 20:37:47,522 - DEBUG - Changing event name from before-parameter-build.cloudsearchdomain.Search to before-parameter-build.cloudsearch-domain.Search
+2026-05-20 20:37:47,526 - DEBUG - Changing event name from docs.*.cloudsearchdomain.Search.complete-section to docs.*.cloudsearch-domain.Search.complete-section
+2026-05-20 20:37:47,790 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\endpoints.json
+2026-05-20 20:37:47,818 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\sdk-default-configuration.json
+2026-05-20 20:37:47,818 - DEBUG - Event choose-service-name: calling handler <function handle_service_name_alias at 0x00000223BD93B480>
+2026-05-20 20:37:48,002 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.json.gz
+2026-05-20 20:37:48,036 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.sdk-extras.json
+2026-05-20 20:37:48,218 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\endpoint-rule-set-1.json.gz
+2026-05-20 20:37:48,227 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\partitions.json
+2026-05-20 20:37:48,234 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_post at 0x00000223BD863060>
+2026-05-20 20:37:48,235 - DEBUG - Event creating-client-class.s3: calling handler <function lazy_call.<locals>._handler at 0x00000223BAA17480>
+2026-05-20 20:37:48,252 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_url at 0x00000223BD862DA0>
+2026-05-20 20:37:48,256 - DEBUG - Setting s3 timeout as (60, 60)
+2026-05-20 20:37:48,267 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\_retry.json
+2026-05-20 20:37:48,268 - DEBUG - Registering retry handlers for service: s3
+2026-05-20 20:37:48,269 - DEBUG - Registering S3 region redirector handler
+2026-05-20 20:37:48,270 - DEBUG - Registering S3Express Identity Resolver
+2026-05-20 20:37:48,270 - INFO - Backup démarré sur le dossier source/
+2026-05-20 20:37:48,283 - INFO - Backup créé : F:\automation\backup_projet\backups\sognane_backup_2026-05-20_20-37-48.zip (0.40 KB)
+2026-05-20 20:37:48,283 - INFO - Démarrage upload - fichier: F:\automation\backup_projet\backups\sognane_backup_2026-05-20_20-37-48.zip
+2026-05-20 20:37:48,284 - DEBUG - Opting out of CRT Transfer Manager. Preferred client: auto, CRT available: False, Instance Optimized: False
+2026-05-20 20:37:48,284 - DEBUG - Using default client. pid: 19764, thread: 15900
+2026-05-20 20:37:48,287 - DEBUG - Acquiring 0
+2026-05-20 20:37:48,289 - DEBUG - UploadSubmissionTask(transfer_id=0, {'transfer_future': <s3transfer.futures.TransferFuture object at 0x00000223BE59C590>}) about to wait for the following futures []
+2026-05-20 20:37:48,296 - DEBUG - UploadSubmissionTask(transfer_id=0, {'transfer_future': <s3transfer.futures.TransferFuture object at 0x00000223BE59C590>}) done waiting for dependent futures
+2026-05-20 20:37:48,298 - DEBUG - Executing task UploadSubmissionTask(transfer_id=0, {'transfer_future': <s3transfer.futures.TransferFuture object at 0x00000223BE59C590>}) with kwargs {'client': <botocore.client.S3 object at 0x00000223BE394EC0>, 'config': <boto3.s3.transfer.TransferConfig object at 0x00000223BD993A10>, 'osutil': <s3transfer.utils.OSUtils object at 0x00000223BE394D70>, 'request_executor': <s3transfer.futures.BoundedExecutor object at 0x00000223BE397CB0>, 'transfer_future': <s3transfer.futures.TransferFuture object at 0x00000223BE59C590>}
+2026-05-20 20:37:48,299 - DEBUG - Submitting task PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-20_20-37-48.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) to executor <s3transfer.futures.BoundedExecutor object at 0x00000223BE397CB0> for transfer request: 0.
+2026-05-20 20:37:48,299 - DEBUG - Acquiring 0
+2026-05-20 20:37:48,302 - DEBUG - PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-20_20-37-48.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) about to wait for the following futures []
+2026-05-20 20:37:48,303 - DEBUG - Releasing acquire 0/None
+2026-05-20 20:37:48,304 - DEBUG - PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-20_20-37-48.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) done waiting for dependent futures
+2026-05-20 20:37:48,305 - DEBUG - Executing task PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-20_20-37-48.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) with kwargs {'client': <botocore.client.S3 object at 0x00000223BE394EC0>, 'fileobj': <s3transfer.utils.ReadFileChunk object at 0x00000223BE59D160>, 'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-20_20-37-48.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}
+2026-05-20 20:37:48,311 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function validate_ascii_metadata at 0x00000223BD95E2A0>
+2026-05-20 20:37:48,311 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function sse_md5 at 0x00000223BD95D430>
+2026-05-20 20:37:48,311 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function convert_body_to_file_like_object at 0x00000223BD95EDA0>
+2026-05-20 20:37:48,312 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function validate_bucket_name at 0x00000223BD95D380>
+2026-05-20 20:37:48,314 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function remove_bucket_from_url_paths_from_model at 0x00000223BD95FB60>
+2026-05-20 20:37:48,315 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <bound method S3RegionRedirectorv2.annotate_request_context of <botocore.utils.S3RegionRedirectorv2 object at 0x00000223BE397230>>
+2026-05-20 20:37:48,316 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <bound method ClientCreator._inject_s3_input_parameters of <botocore.client.ClientCreator object at 0x00000223BDA70AD0>>
+2026-05-20 20:37:48,316 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function generate_idempotent_uuid at 0x00000223BD95D170>
+2026-05-20 20:37:48,317 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function _handle_request_validation_mode_member at 0x00000223BD964460>
+2026-05-20 20:37:48,318 - DEBUG - Event before-endpoint-resolution.s3: calling handler <function customize_endpoint_resolver_builtins at 0x00000223BD95FD70>
+2026-05-20 20:37:48,318 - DEBUG - Event before-endpoint-resolution.s3: calling handler <bound method S3RegionRedirectorv2.redirect_from_cache of <botocore.utils.S3RegionRedirectorv2 object at 0x00000223BE397230>>
+2026-05-20 20:37:48,319 - DEBUG - Calling endpoint provider with parameters: {'Bucket': 'mon-bucket', 'Region': 'us-east-1', 'UseFIPS': False, 'UseDualStack': False, 'Endpoint': 'http://localhost:4566', 'ForcePathStyle': True, 'Accelerate': False, 'UseGlobalEndpoint': True, 'Key': 'sognane_backup_2026-05-20_20-37-48.zip', 'DisableMultiRegionAccessPoints': False, 'UseArnRegion': True, 'DisableS3ExpressSessionAuth': False}
+2026-05-20 20:37:48,320 - DEBUG - Endpoint provider result: http://localhost:4566/mon-bucket
+2026-05-20 20:37:48,320 - DEBUG - Selecting from endpoint provider's list of auth schemes: "sigv4". User selected auth scheme is: "None"
+2026-05-20 20:37:48,321 - DEBUG - Selected auth type "v4" as "v4" with signing context params: {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}
+2026-05-20 20:37:48,323 - DEBUG - Event before-call.s3.PutObject: calling handler <function add_expect_header at 0x00000223BD95D7A0>
+2026-05-20 20:37:48,325 - DEBUG - Adding expect 100 continue header to request.
+2026-05-20 20:37:48,326 - DEBUG - Event before-call.s3.PutObject: calling handler <bound method S3ExpressIdentityResolver.apply_signing_cache_key of <botocore.utils.S3ExpressIdentityResolver object at 0x00000223BE397380>>
+2026-05-20 20:37:48,327 - DEBUG - Event before-call.s3.PutObject: calling handler <function add_recursion_detection_header at 0x00000223BD93B5E0>
+2026-05-20 20:37:48,327 - DEBUG - Event before-call.s3.PutObject: calling handler <function inject_api_version_header_if_needed at 0x00000223BD95EF00>
+2026-05-20 20:37:48,332 - DEBUG - Making request for OperationModel(name=PutObject) with params: {'url_path': '/sognane_backup_2026-05-20_20-37-48.zip', 'query_string': {}, 'method': 'PUT', 'headers': {'x-amz-sdk-checksum-algorithm': 'CRC32', 'User-Agent': 'Boto3/1.43.11 md/Botocore#1.43.11 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.14.3 md/pyimpl#CPython m/b,N,G,Z,D,e cfg/retry-mode#legacy Botocore/1.43.11', 'Expect': '100-continue', 'x-amz-checksum-crc32': 'dlW0Og=='}, 'body': <s3transfer.utils.ReadFileChunk object at 0x00000223BE59D160>, 'auth_path': '/mon-bucket/sognane_backup_2026-05-20_20-37-48.zip', 'url': 'http://localhost:4566/mon-bucket/sognane_backup_2026-05-20_20-37-48.zip', 'context': {'client_region': 'us-east-1', 'client_config': <botocore.config.Config object at 0x00000223BE395160>, 'has_streaming_input': True, 'auth_type': 'v4', 'unsigned_payload': None, 'auth_options': ['aws.auth#sigv4'], 's3_redirect': {'redirected': False, 'bucket': 'mon-bucket', 'params': {'Bucket': 'mon-bucket', 'Key': 'sognane_backup_2026-05-20_20-37-48.zip', 'Body': <s3transfer.utils.ReadFileChunk object at 0x00000223BE59D160>, 'ChecksumAlgorithm': 'CRC32'}}, 'input_params': {'Bucket': 'mon-bucket', 'Key': 'sognane_backup_2026-05-20_20-37-48.zip'}, 'signing': {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}, 'endpoint_properties': {'authSchemes': [{'disableDoubleEncoding': True, 'name': 'sigv4', 'signingName': 's3', 'signingRegion': 'us-east-1'}]}, 'checksum': {'request_algorithm': {'algorithm': 'crc32', 'in': 'header', 'name': 'x-amz-checksum-crc32'}}}}
+2026-05-20 20:37:48,333 - DEBUG - Event request-created.s3.PutObject: calling handler <function signal_not_transferring at 0x00000223BD44B110>
+2026-05-20 20:37:48,334 - DEBUG - Event request-created.s3.PutObject: calling handler <bound method RequestSigner.handler of <botocore.signers.RequestSigner object at 0x00000223BE395010>>
+2026-05-20 20:37:48,335 - DEBUG - Event choose-signer.s3.PutObject: calling handler <bound method ClientCreator._default_s3_presign_to_sigv2 of <botocore.client.ClientCreator object at 0x00000223BDA70AD0>>
+2026-05-20 20:37:48,336 - DEBUG - Event choose-signer.s3.PutObject: calling handler <function set_operation_specific_signer at 0x00000223BD95CE00>
+2026-05-20 20:37:48,336 - DEBUG - Event before-sign.s3.PutObject: calling handler <function remove_arn_from_signing_path at 0x00000223BD95FCC0>
+2026-05-20 20:37:48,337 - DEBUG - Event before-sign.s3.PutObject: calling handler <function _set_extra_headers_for_unsigned_request at 0x00000223BD964510>
+2026-05-20 20:37:48,337 - DEBUG - Event before-sign.s3.PutObject: calling handler <bound method S3ExpressIdentityResolver.resolve_s3express_identity of <botocore.utils.S3ExpressIdentityResolver object at 0x00000223BE397380>>
+2026-05-20 20:37:48,338 - DEBUG - Calculating signature using v4 auth.
+2026-05-20 20:37:48,338 - DEBUG - CanonicalRequest:
+PUT
+/mon-bucket/sognane_backup_2026-05-20_20-37-48.zip
+
+host:localhost:4566
+x-amz-checksum-crc32:dlW0Og==
+x-amz-content-sha256:21c8091ac039cbcd26f30728b39e042b85cdbd23b868061766d6ec892d8878a4
+x-amz-date:20260520T203748Z
+x-amz-sdk-checksum-algorithm:CRC32
+
+host;x-amz-checksum-crc32;x-amz-content-sha256;x-amz-date;x-amz-sdk-checksum-algorithm
+21c8091ac039cbcd26f30728b39e042b85cdbd23b868061766d6ec892d8878a4
+2026-05-20 20:37:48,339 - DEBUG - StringToSign:
+AWS4-HMAC-SHA256
+20260520T203748Z
+20260520/us-east-1/s3/aws4_request
+fbe58cf0a57a8f105c5c905e9931a58aa4a844660e9fa4bf03a56ea441a7a8ba
+2026-05-20 20:37:48,343 - DEBUG - Signature:
+97624276617854572d37dae08ac273a215f49f8e9b6abfcfa1e611196804ec69
+2026-05-20 20:37:48,343 - DEBUG - Event request-created.s3.PutObject: calling handler <bound method UserAgentString.rebuild_and_replace_user_agent_handler of <botocore.useragent.UserAgentString object at 0x00000223BE590050>>
+2026-05-20 20:37:48,345 - DEBUG - Event request-created.s3.PutObject: calling handler <function signal_transferring at 0x00000223BD68FED0>
+2026-05-20 20:37:48,346 - DEBUG - Event request-created.s3.PutObject: calling handler <function add_retry_headers at 0x00000223BD95FAB0>
+2026-05-20 20:37:48,347 - DEBUG - Sending http request: <AWSPreparedRequest stream_output=False, method=PUT, url=http://localhost:4566/mon-bucket/sognane_backup_2026-05-20_20-37-48.zip, headers={'x-amz-sdk-checksum-algorithm': b'CRC32', 'User-Agent': b'Boto3/1.43.11 md/Botocore#1.43.11 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.14.3 md/pyimpl#CPython m/b,N,G,Z,D,U,e cfg/retry-mode#legacy Botocore/1.43.11', 'Expect': b'100-continue', 'x-amz-checksum-crc32': b'dlW0Og==', 'X-Amz-Date': b'20260520T203748Z', 'X-Amz-Content-SHA256': b'21c8091ac039cbcd26f30728b39e042b85cdbd23b868061766d6ec892d8878a4', 'Authorization': b'AWS4-HMAC-SHA256 Credential=test/20260520/us-east-1/s3/aws4_request, SignedHeaders=host;x-amz-checksum-crc32;x-amz-content-sha256;x-amz-date;x-amz-sdk-checksum-algorithm, Signature=97624276617854572d37dae08ac273a215f49f8e9b6abfcfa1e611196804ec69', 'amz-sdk-invocation-id': b'4d0c7f86-086a-4702-bd77-356dd5975e8f', 'amz-sdk-request': b'attempt=1', 'Content-Length': '410'}>
+2026-05-20 20:37:48,350 - DEBUG - Starting new HTTP connection (1): localhost:4566
+2026-05-20 20:37:48,370 - DEBUG - Waiting for 100 Continue response.
+2026-05-20 20:37:48,380 - DEBUG - 100 Continue response seen, now sending request body.
+2026-05-20 20:37:48,396 - DEBUG - http://localhost:4566 "PUT /mon-bucket/sognane_backup_2026-05-20_20-37-48.zip HTTP/1.1" 200 0
+2026-05-20 20:37:48,399 - DEBUG - Event before-parse.s3.PutObject: calling handler <function _handle_200_error at 0x00000223BD9641A0>
+2026-05-20 20:37:48,400 - DEBUG - Event before-parse.s3.PutObject: calling handler <function handle_expires_header at 0x00000223BD95FED0>
+2026-05-20 20:37:48,400 - DEBUG - Response headers: {'Content-Type': 'application/xml', 'ETag': '"4e387d30e2f8218798220d832229ae84"', 'x-amz-checksum-crc32': 'dlW0Og==', 'x-amz-server-side-encryption': 'AES256', 'x-amz-request-id': '54c66172-d267-4cb3-bb96-f55ec5bca42c', 'x-amz-id-2': 's9lzHYrFp76ZVxRcpX9+5cjAnEH2ROuNkd2BHfIa6UkFVdtjf5mKR3/eTPFvsiP/XV/VLi31234=', 'Connection': 'close', 'Content-Length': '0', 'date': 'Wed, 20 May 2026 20:37:48 GMT', 'server': 'hypercorn-h11'}
+2026-05-20 20:37:48,401 - DEBUG - Response body:
+b''
+2026-05-20 20:37:48,402 - DEBUG - Event needs-retry.s3.PutObject: calling handler <function _update_status_code at 0x00000223BD9643B0>
+2026-05-20 20:37:48,403 - DEBUG - Event needs-retry.s3.PutObject: calling handler <botocore.retryhandler.RetryHandler object at 0x00000223BE3970E0>
+2026-05-20 20:37:48,403 - DEBUG - No retry needed.
+2026-05-20 20:37:48,409 - DEBUG - Event needs-retry.s3.PutObject: calling handler <bound method S3RegionRedirectorv2.redirect_from_error of <botocore.utils.S3RegionRedirectorv2 object at 0x00000223BE397230>>
+2026-05-20 20:37:48,410 - DEBUG - Releasing acquire 0/None
+2026-05-21 13:51:45,344 - DEBUG - Changing event name from creating-client-class.iot-data to creating-client-class.iot-data-plane
+2026-05-21 13:51:45,520 - DEBUG - Changing event name from before-call.apigateway to before-call.api-gateway
+2026-05-21 13:51:45,521 - DEBUG - Changing event name from request-created.machinelearning.Predict to request-created.machine-learning.Predict
+2026-05-21 13:51:45,524 - DEBUG - Changing event name from before-parameter-build.autoscaling.CreateLaunchConfiguration to before-parameter-build.auto-scaling.CreateLaunchConfiguration
+2026-05-21 13:51:45,525 - DEBUG - Changing event name from before-parameter-build.route53 to before-parameter-build.route-53
+2026-05-21 13:51:45,526 - DEBUG - Changing event name from request-created.cloudsearchdomain.Search to request-created.cloudsearch-domain.Search
+2026-05-21 13:51:45,528 - DEBUG - Changing event name from docs.*.autoscaling.CreateLaunchConfiguration.complete-section to docs.*.auto-scaling.CreateLaunchConfiguration.complete-section
+2026-05-21 13:51:45,538 - DEBUG - Changing event name from before-parameter-build.logs.CreateExportTask to before-parameter-build.cloudwatch-logs.CreateExportTask
+2026-05-21 13:51:45,539 - DEBUG - Changing event name from docs.*.logs.CreateExportTask.complete-section to docs.*.cloudwatch-logs.CreateExportTask.complete-section
+2026-05-21 13:51:45,540 - DEBUG - Changing event name from before-parameter-build.cloudsearchdomain.Search to before-parameter-build.cloudsearch-domain.Search
+2026-05-21 13:51:45,540 - DEBUG - Changing event name from docs.*.cloudsearchdomain.Search.complete-section to docs.*.cloudsearch-domain.Search.complete-section
+2026-05-21 13:51:45,809 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\endpoints.json
+2026-05-21 13:51:45,861 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\sdk-default-configuration.json
+2026-05-21 13:51:45,862 - DEBUG - Event choose-service-name: calling handler <function handle_service_name_alias at 0x00000217EC40B480>
+2026-05-21 13:51:46,411 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.json.gz
+2026-05-21 13:51:46,460 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.sdk-extras.json
+2026-05-21 13:51:46,697 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\endpoint-rule-set-1.json.gz
+2026-05-21 13:51:46,744 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\partitions.json
+2026-05-21 13:51:46,759 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_post at 0x00000217EC32F060>
+2026-05-21 13:51:46,763 - DEBUG - Event creating-client-class.s3: calling handler <function lazy_call.<locals>._handler at 0x00000217E94D7480>
+2026-05-21 13:51:46,782 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_url at 0x00000217EC32EDA0>
+2026-05-21 13:51:46,792 - DEBUG - Setting s3 timeout as (60, 60)
+2026-05-21 13:51:46,833 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\_retry.json
+2026-05-21 13:51:46,834 - DEBUG - Registering retry handlers for service: s3
+2026-05-21 13:51:46,838 - DEBUG - Registering S3 region redirector handler
+2026-05-21 13:51:46,839 - DEBUG - Registering S3Express Identity Resolver
+2026-05-21 13:51:46,840 - INFO - Backup démarré sur le dossier source/
+2026-05-21 13:51:46,847 - INFO - Backup créé : F:\automation\backup_projet\backups\sognane_backup_2026-05-21_13-51-46.zip (0.40 KB)
+2026-05-21 13:51:46,848 - INFO - Démarrage upload - fichier: F:\automation\backup_projet\backups\sognane_backup_2026-05-21_13-51-46.zip
+2026-05-21 13:51:46,848 - DEBUG - Opting out of CRT Transfer Manager. Preferred client: auto, CRT available: False, Instance Optimized: False
+2026-05-21 13:51:46,849 - DEBUG - Using default client. pid: 6068, thread: 7660
+2026-05-21 13:51:46,850 - DEBUG - Acquiring 0
+2026-05-21 13:51:46,857 - DEBUG - UploadSubmissionTask(transfer_id=0, {'transfer_future': <s3transfer.futures.TransferFuture object at 0x00000217ED07C590>}) about to wait for the following futures []
+2026-05-21 13:51:46,858 - DEBUG - UploadSubmissionTask(transfer_id=0, {'transfer_future': <s3transfer.futures.TransferFuture object at 0x00000217ED07C590>}) done waiting for dependent futures
+2026-05-21 13:51:46,859 - DEBUG - Executing task UploadSubmissionTask(transfer_id=0, {'transfer_future': <s3transfer.futures.TransferFuture object at 0x00000217ED07C590>}) with kwargs {'client': <botocore.client.S3 object at 0x00000217ECE74EC0>, 'config': <boto3.s3.transfer.TransferConfig object at 0x00000217EC463A10>, 'osutil': <s3transfer.utils.OSUtils object at 0x00000217ECE74D70>, 'request_executor': <s3transfer.futures.BoundedExecutor object at 0x00000217ECE77CB0>, 'transfer_future': <s3transfer.futures.TransferFuture object at 0x00000217ED07C590>}
+2026-05-21 13:51:46,860 - DEBUG - Submitting task PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_13-51-46.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) to executor <s3transfer.futures.BoundedExecutor object at 0x00000217ECE77CB0> for transfer request: 0.
+2026-05-21 13:51:46,860 - DEBUG - Acquiring 0
+2026-05-21 13:51:46,861 - DEBUG - PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_13-51-46.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) about to wait for the following futures []
+2026-05-21 13:51:46,861 - DEBUG - Releasing acquire 0/None
+2026-05-21 13:51:46,862 - DEBUG - PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_13-51-46.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) done waiting for dependent futures
+2026-05-21 13:51:46,863 - DEBUG - Executing task PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_13-51-46.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) with kwargs {'client': <botocore.client.S3 object at 0x00000217ECE74EC0>, 'fileobj': <s3transfer.utils.ReadFileChunk object at 0x00000217ED07D160>, 'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_13-51-46.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}
+2026-05-21 13:51:46,864 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function validate_ascii_metadata at 0x00000217EC42E2A0>
+2026-05-21 13:51:46,864 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function sse_md5 at 0x00000217EC42D430>
+2026-05-21 13:51:46,864 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function convert_body_to_file_like_object at 0x00000217EC42EDA0>
+2026-05-21 13:51:46,865 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function validate_bucket_name at 0x00000217EC42D380>
+2026-05-21 13:51:46,866 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function remove_bucket_from_url_paths_from_model at 0x00000217EC42FB60>
+2026-05-21 13:51:46,866 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <bound method S3RegionRedirectorv2.annotate_request_context of <botocore.utils.S3RegionRedirectorv2 object at 0x00000217ECE77230>>
+2026-05-21 13:51:46,866 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <bound method ClientCreator._inject_s3_input_parameters of <botocore.client.ClientCreator object at 0x00000217EC540AD0>>
+2026-05-21 13:51:46,867 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function generate_idempotent_uuid at 0x00000217EC42D170>
+2026-05-21 13:51:46,868 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function _handle_request_validation_mode_member at 0x00000217EC434460>
+2026-05-21 13:51:46,870 - DEBUG - Event before-endpoint-resolution.s3: calling handler <function customize_endpoint_resolver_builtins at 0x00000217EC42FD70>
+2026-05-21 13:51:46,871 - DEBUG - Event before-endpoint-resolution.s3: calling handler <bound method S3RegionRedirectorv2.redirect_from_cache of <botocore.utils.S3RegionRedirectorv2 object at 0x00000217ECE77230>>
+2026-05-21 13:51:46,872 - DEBUG - Calling endpoint provider with parameters: {'Bucket': 'mon-bucket', 'Region': 'us-east-1', 'UseFIPS': False, 'UseDualStack': False, 'Endpoint': 'http://localhost:4566', 'ForcePathStyle': True, 'Accelerate': False, 'UseGlobalEndpoint': True, 'Key': 'sognane_backup_2026-05-21_13-51-46.zip', 'DisableMultiRegionAccessPoints': False, 'UseArnRegion': True, 'DisableS3ExpressSessionAuth': False}
+2026-05-21 13:51:46,876 - DEBUG - Endpoint provider result: http://localhost:4566/mon-bucket
+2026-05-21 13:51:46,876 - DEBUG - Selecting from endpoint provider's list of auth schemes: "sigv4". User selected auth scheme is: "None"
+2026-05-21 13:51:46,877 - DEBUG - Selected auth type "v4" as "v4" with signing context params: {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}
+2026-05-21 13:51:46,878 - DEBUG - Event before-call.s3.PutObject: calling handler <function add_expect_header at 0x00000217EC42D7A0>
+2026-05-21 13:51:46,878 - DEBUG - Adding expect 100 continue header to request.
+2026-05-21 13:51:46,879 - DEBUG - Event before-call.s3.PutObject: calling handler <bound method S3ExpressIdentityResolver.apply_signing_cache_key of <botocore.utils.S3ExpressIdentityResolver object at 0x00000217ECE77380>>
+2026-05-21 13:51:46,879 - DEBUG - Event before-call.s3.PutObject: calling handler <function add_recursion_detection_header at 0x00000217EC40B5E0>
+2026-05-21 13:51:46,879 - DEBUG - Event before-call.s3.PutObject: calling handler <function inject_api_version_header_if_needed at 0x00000217EC42EF00>
+2026-05-21 13:51:46,905 - DEBUG - Making request for OperationModel(name=PutObject) with params: {'url_path': '/sognane_backup_2026-05-21_13-51-46.zip', 'query_string': {}, 'method': 'PUT', 'headers': {'x-amz-sdk-checksum-algorithm': 'CRC32', 'User-Agent': 'Boto3/1.43.11 md/Botocore#1.43.11 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.14.3 md/pyimpl#CPython m/Z,D,e,N,b,G cfg/retry-mode#legacy Botocore/1.43.11', 'Expect': '100-continue', 'x-amz-checksum-crc32': 'dlW0Og=='}, 'body': <s3transfer.utils.ReadFileChunk object at 0x00000217ED07D160>, 'auth_path': '/mon-bucket/sognane_backup_2026-05-21_13-51-46.zip', 'url': 'http://localhost:4566/mon-bucket/sognane_backup_2026-05-21_13-51-46.zip', 'context': {'client_region': 'us-east-1', 'client_config': <botocore.config.Config object at 0x00000217ECE75160>, 'has_streaming_input': True, 'auth_type': 'v4', 'unsigned_payload': None, 'auth_options': ['aws.auth#sigv4'], 's3_redirect': {'redirected': False, 'bucket': 'mon-bucket', 'params': {'Bucket': 'mon-bucket', 'Key': 'sognane_backup_2026-05-21_13-51-46.zip', 'Body': <s3transfer.utils.ReadFileChunk object at 0x00000217ED07D160>, 'ChecksumAlgorithm': 'CRC32'}}, 'input_params': {'Bucket': 'mon-bucket', 'Key': 'sognane_backup_2026-05-21_13-51-46.zip'}, 'signing': {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}, 'endpoint_properties': {'authSchemes': [{'disableDoubleEncoding': True, 'name': 'sigv4', 'signingName': 's3', 'signingRegion': 'us-east-1'}]}, 'checksum': {'request_algorithm': {'algorithm': 'crc32', 'in': 'header', 'name': 'x-amz-checksum-crc32'}}}}
+2026-05-21 13:51:46,907 - DEBUG - Event request-created.s3.PutObject: calling handler <function signal_not_transferring at 0x00000217EBF1B110>
+2026-05-21 13:51:46,908 - DEBUG - Event request-created.s3.PutObject: calling handler <bound method RequestSigner.handler of <botocore.signers.RequestSigner object at 0x00000217ECE75010>>
+2026-05-21 13:51:46,908 - DEBUG - Event choose-signer.s3.PutObject: calling handler <bound method ClientCreator._default_s3_presign_to_sigv2 of <botocore.client.ClientCreator object at 0x00000217EC540AD0>>
+2026-05-21 13:51:46,908 - DEBUG - Event choose-signer.s3.PutObject: calling handler <function set_operation_specific_signer at 0x00000217EC42CE00>
+2026-05-21 13:51:46,909 - DEBUG - Event before-sign.s3.PutObject: calling handler <function remove_arn_from_signing_path at 0x00000217EC42FCC0>
+2026-05-21 13:51:46,909 - DEBUG - Event before-sign.s3.PutObject: calling handler <function _set_extra_headers_for_unsigned_request at 0x00000217EC434510>
+2026-05-21 13:51:46,909 - DEBUG - Event before-sign.s3.PutObject: calling handler <bound method S3ExpressIdentityResolver.resolve_s3express_identity of <botocore.utils.S3ExpressIdentityResolver object at 0x00000217ECE77380>>
+2026-05-21 13:51:46,910 - DEBUG - Calculating signature using v4 auth.
+2026-05-21 13:51:46,911 - DEBUG - CanonicalRequest:
+PUT
+/mon-bucket/sognane_backup_2026-05-21_13-51-46.zip
+
+host:localhost:4566
+x-amz-checksum-crc32:dlW0Og==
+x-amz-content-sha256:21c8091ac039cbcd26f30728b39e042b85cdbd23b868061766d6ec892d8878a4
+x-amz-date:20260521T135146Z
+x-amz-sdk-checksum-algorithm:CRC32
+
+host;x-amz-checksum-crc32;x-amz-content-sha256;x-amz-date;x-amz-sdk-checksum-algorithm
+21c8091ac039cbcd26f30728b39e042b85cdbd23b868061766d6ec892d8878a4
+2026-05-21 13:51:46,911 - DEBUG - StringToSign:
+AWS4-HMAC-SHA256
+20260521T135146Z
+20260521/us-east-1/s3/aws4_request
+2ab54a3d345558766a642bb7c72465ca8dc8024afbdfdca421a32e0c0be97984
+2026-05-21 13:51:46,912 - DEBUG - Signature:
+14deda887489aedb41fff8f4c3e93c8a87e2fab8bed388f4e1052bfb73774e06
+2026-05-21 13:51:46,913 - DEBUG - Event request-created.s3.PutObject: calling handler <bound method UserAgentString.rebuild_and_replace_user_agent_handler of <botocore.useragent.UserAgentString object at 0x00000217ED070050>>
+2026-05-21 13:51:46,913 - DEBUG - Event request-created.s3.PutObject: calling handler <function signal_transferring at 0x00000217EC15FED0>
+2026-05-21 13:51:46,914 - DEBUG - Event request-created.s3.PutObject: calling handler <function add_retry_headers at 0x00000217EC42FAB0>
+2026-05-21 13:51:46,914 - DEBUG - Sending http request: <AWSPreparedRequest stream_output=False, method=PUT, url=http://localhost:4566/mon-bucket/sognane_backup_2026-05-21_13-51-46.zip, headers={'x-amz-sdk-checksum-algorithm': b'CRC32', 'User-Agent': b'Boto3/1.43.11 md/Botocore#1.43.11 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.14.3 md/pyimpl#CPython m/Z,U,D,e,N,b,G cfg/retry-mode#legacy Botocore/1.43.11', 'Expect': b'100-continue', 'x-amz-checksum-crc32': b'dlW0Og==', 'X-Amz-Date': b'20260521T135146Z', 'X-Amz-Content-SHA256': b'21c8091ac039cbcd26f30728b39e042b85cdbd23b868061766d6ec892d8878a4', 'Authorization': b'AWS4-HMAC-SHA256 Credential=test/20260521/us-east-1/s3/aws4_request, SignedHeaders=host;x-amz-checksum-crc32;x-amz-content-sha256;x-amz-date;x-amz-sdk-checksum-algorithm, Signature=14deda887489aedb41fff8f4c3e93c8a87e2fab8bed388f4e1052bfb73774e06', 'amz-sdk-invocation-id': b'3b6d5fbc-a105-485d-b407-da0cf6b8915a', 'amz-sdk-request': b'attempt=1', 'Content-Length': '410'}>
+2026-05-21 13:51:46,916 - DEBUG - Starting new HTTP connection (1): localhost:4566
+2026-05-21 13:51:46,944 - DEBUG - Waiting for 100 Continue response.
+2026-05-21 13:51:47,012 - DEBUG - 100 Continue response seen, now sending request body.
+2026-05-21 13:51:47,206 - DEBUG - http://localhost:4566 "PUT /mon-bucket/sognane_backup_2026-05-21_13-51-46.zip HTTP/1.1" 200 0
+2026-05-21 13:51:47,207 - DEBUG - Event before-parse.s3.PutObject: calling handler <function _handle_200_error at 0x00000217EC4341A0>
+2026-05-21 13:51:47,208 - DEBUG - Event before-parse.s3.PutObject: calling handler <function handle_expires_header at 0x00000217EC42FED0>
+2026-05-21 13:51:47,208 - DEBUG - Response headers: {'Content-Type': 'application/xml', 'ETag': '"4e387d30e2f8218798220d832229ae84"', 'x-amz-checksum-crc32': 'dlW0Og==', 'x-amz-server-side-encryption': 'AES256', 'x-amz-request-id': 'a00b0ed2-96e2-428b-92ca-4536626607b9', 'x-amz-id-2': 's9lzHYrFp76ZVxRcpX9+5cjAnEH2ROuNkd2BHfIa6UkFVdtjf5mKR3/eTPFvsiP/XV/VLi31234=', 'Connection': 'close', 'Content-Length': '0', 'date': 'Thu, 21 May 2026 13:51:47 GMT', 'server': 'hypercorn-h11'}
+2026-05-21 13:51:47,209 - DEBUG - Response body:
+b''
+2026-05-21 13:51:47,210 - DEBUG - Event needs-retry.s3.PutObject: calling handler <function _update_status_code at 0x00000217EC4343B0>
+2026-05-21 13:51:47,210 - DEBUG - Event needs-retry.s3.PutObject: calling handler <botocore.retryhandler.RetryHandler object at 0x00000217ECE770E0>
+2026-05-21 13:51:47,211 - DEBUG - No retry needed.
+2026-05-21 13:51:47,211 - DEBUG - Event needs-retry.s3.PutObject: calling handler <bound method S3RegionRedirectorv2.redirect_from_error of <botocore.utils.S3RegionRedirectorv2 object at 0x00000217ECE77230>>
+2026-05-21 13:51:47,212 - DEBUG - Releasing acquire 0/None
+2026-05-21 14:33:51,253 - DEBUG - Changing event name from creating-client-class.iot-data to creating-client-class.iot-data-plane
+2026-05-21 14:33:51,267 - DEBUG - Changing event name from before-call.apigateway to before-call.api-gateway
+2026-05-21 14:33:51,272 - DEBUG - Changing event name from request-created.machinelearning.Predict to request-created.machine-learning.Predict
+2026-05-21 14:33:51,286 - DEBUG - Changing event name from before-parameter-build.autoscaling.CreateLaunchConfiguration to before-parameter-build.auto-scaling.CreateLaunchConfiguration
+2026-05-21 14:33:51,287 - DEBUG - Changing event name from before-parameter-build.route53 to before-parameter-build.route-53
+2026-05-21 14:33:51,289 - DEBUG - Changing event name from request-created.cloudsearchdomain.Search to request-created.cloudsearch-domain.Search
+2026-05-21 14:33:51,303 - DEBUG - Changing event name from docs.*.autoscaling.CreateLaunchConfiguration.complete-section to docs.*.auto-scaling.CreateLaunchConfiguration.complete-section
+2026-05-21 14:33:51,309 - DEBUG - Changing event name from before-parameter-build.logs.CreateExportTask to before-parameter-build.cloudwatch-logs.CreateExportTask
+2026-05-21 14:33:51,315 - DEBUG - Changing event name from docs.*.logs.CreateExportTask.complete-section to docs.*.cloudwatch-logs.CreateExportTask.complete-section
+2026-05-21 14:33:51,318 - DEBUG - Changing event name from before-parameter-build.cloudsearchdomain.Search to before-parameter-build.cloudsearch-domain.Search
+2026-05-21 14:33:51,319 - DEBUG - Changing event name from docs.*.cloudsearchdomain.Search.complete-section to docs.*.cloudsearch-domain.Search.complete-section
+2026-05-21 14:33:51,635 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\endpoints.json
+2026-05-21 14:33:51,699 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\sdk-default-configuration.json
+2026-05-21 14:33:51,700 - DEBUG - Event choose-service-name: calling handler <function handle_service_name_alias at 0x0000018772FBB480>
+2026-05-21 14:33:52,053 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.json.gz
+2026-05-21 14:33:52,098 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.sdk-extras.json
+2026-05-21 14:33:52,330 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\endpoint-rule-set-1.json.gz
+2026-05-21 14:33:52,337 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\partitions.json
+2026-05-21 14:33:52,342 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_post at 0x0000018772EDF060>
+2026-05-21 14:33:52,343 - DEBUG - Event creating-client-class.s3: calling handler <function lazy_call.<locals>._handler at 0x0000018770077480>
+2026-05-21 14:33:52,354 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_url at 0x0000018772EDEDA0>
+2026-05-21 14:33:52,363 - DEBUG - Setting s3 timeout as (60, 60)
+2026-05-21 14:33:52,370 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\_retry.json
+2026-05-21 14:33:52,371 - DEBUG - Registering retry handlers for service: s3
+2026-05-21 14:33:52,372 - DEBUG - Registering S3 region redirector handler
+2026-05-21 14:33:52,374 - DEBUG - Registering S3Express Identity Resolver
+2026-05-21 14:33:52,375 - INFO - Backup démarré sur le dossier source/
+2026-05-21 14:33:52,385 - INFO - Backup créé : F:\automation\backup_projet\backups\sognane_backup_2026-05-21_14-33-52.zip (0.40 KB)
+2026-05-21 14:33:52,386 - INFO - Démarrage upload - fichier: F:\automation\backup_projet\backups\sognane_backup_2026-05-21_14-33-52.zip
+2026-05-21 14:33:52,386 - DEBUG - Opting out of CRT Transfer Manager. Preferred client: auto, CRT available: False, Instance Optimized: False
+2026-05-21 14:33:52,387 - DEBUG - Using default client. pid: 17068, thread: 10684
+2026-05-21 14:33:52,388 - DEBUG - Acquiring 0
+2026-05-21 14:33:52,389 - DEBUG - UploadSubmissionTask(transfer_id=0, {'transfer_future': <s3transfer.futures.TransferFuture object at 0x0000018773C4C590>}) about to wait for the following futures []
+2026-05-21 14:33:52,391 - DEBUG - UploadSubmissionTask(transfer_id=0, {'transfer_future': <s3transfer.futures.TransferFuture object at 0x0000018773C4C590>}) done waiting for dependent futures
+2026-05-21 14:33:52,394 - DEBUG - Executing task UploadSubmissionTask(transfer_id=0, {'transfer_future': <s3transfer.futures.TransferFuture object at 0x0000018773C4C590>}) with kwargs {'client': <botocore.client.S3 object at 0x0000018773A44EC0>, 'config': <boto3.s3.transfer.TransferConfig object at 0x0000018773013A10>, 'osutil': <s3transfer.utils.OSUtils object at 0x0000018773A44D70>, 'request_executor': <s3transfer.futures.BoundedExecutor object at 0x0000018773A47CB0>, 'transfer_future': <s3transfer.futures.TransferFuture object at 0x0000018773C4C590>}
+2026-05-21 14:33:52,396 - DEBUG - Submitting task PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_14-33-52.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) to executor <s3transfer.futures.BoundedExecutor object at 0x0000018773A47CB0> for transfer request: 0.
+2026-05-21 14:33:52,397 - DEBUG - Acquiring 0
+2026-05-21 14:33:52,398 - DEBUG - PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_14-33-52.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) about to wait for the following futures []
+2026-05-21 14:33:52,399 - DEBUG - Releasing acquire 0/None
+2026-05-21 14:33:52,399 - DEBUG - PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_14-33-52.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) done waiting for dependent futures
+2026-05-21 14:33:52,400 - DEBUG - Executing task PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_14-33-52.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) with kwargs {'client': <botocore.client.S3 object at 0x0000018773A44EC0>, 'fileobj': <s3transfer.utils.ReadFileChunk object at 0x0000018773C4D160>, 'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_14-33-52.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}
+2026-05-21 14:33:52,402 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function validate_ascii_metadata at 0x0000018772FDE2A0>
+2026-05-21 14:33:52,402 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function sse_md5 at 0x0000018772FDD430>
+2026-05-21 14:33:52,403 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function convert_body_to_file_like_object at 0x0000018772FDEDA0>
+2026-05-21 14:33:52,403 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function validate_bucket_name at 0x0000018772FDD380>
+2026-05-21 14:33:52,403 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function remove_bucket_from_url_paths_from_model at 0x0000018772FDFB60>
+2026-05-21 14:33:52,404 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <bound method S3RegionRedirectorv2.annotate_request_context of <botocore.utils.S3RegionRedirectorv2 object at 0x0000018773A47230>>
+2026-05-21 14:33:52,404 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <bound method ClientCreator._inject_s3_input_parameters of <botocore.client.ClientCreator object at 0x0000018773110AD0>>
+2026-05-21 14:33:52,404 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function generate_idempotent_uuid at 0x0000018772FDD170>
+2026-05-21 14:33:52,405 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function _handle_request_validation_mode_member at 0x0000018772FE4460>
+2026-05-21 14:33:52,406 - DEBUG - Event before-endpoint-resolution.s3: calling handler <function customize_endpoint_resolver_builtins at 0x0000018772FDFD70>
+2026-05-21 14:33:52,406 - DEBUG - Event before-endpoint-resolution.s3: calling handler <bound method S3RegionRedirectorv2.redirect_from_cache of <botocore.utils.S3RegionRedirectorv2 object at 0x0000018773A47230>>
+2026-05-21 14:33:52,407 - DEBUG - Calling endpoint provider with parameters: {'Bucket': 'mon-bucket', 'Region': 'us-east-1', 'UseFIPS': False, 'UseDualStack': False, 'Endpoint': 'http://localhost:4566', 'ForcePathStyle': True, 'Accelerate': False, 'UseGlobalEndpoint': True, 'Key': 'sognane_backup_2026-05-21_14-33-52.zip', 'DisableMultiRegionAccessPoints': False, 'UseArnRegion': True, 'DisableS3ExpressSessionAuth': False}
+2026-05-21 14:33:52,412 - DEBUG - Endpoint provider result: http://localhost:4566/mon-bucket
+2026-05-21 14:33:52,412 - DEBUG - Selecting from endpoint provider's list of auth schemes: "sigv4". User selected auth scheme is: "None"
+2026-05-21 14:33:52,415 - DEBUG - Selected auth type "v4" as "v4" with signing context params: {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}
+2026-05-21 14:33:52,418 - DEBUG - Event before-call.s3.PutObject: calling handler <function add_expect_header at 0x0000018772FDD7A0>
+2026-05-21 14:33:52,419 - DEBUG - Adding expect 100 continue header to request.
+2026-05-21 14:33:52,419 - DEBUG - Event before-call.s3.PutObject: calling handler <bound method S3ExpressIdentityResolver.apply_signing_cache_key of <botocore.utils.S3ExpressIdentityResolver object at 0x0000018773A47380>>
+2026-05-21 14:33:52,419 - DEBUG - Event before-call.s3.PutObject: calling handler <function add_recursion_detection_header at 0x0000018772FBB5E0>
+2026-05-21 14:33:52,420 - DEBUG - Event before-call.s3.PutObject: calling handler <function inject_api_version_header_if_needed at 0x0000018772FDEF00>
+2026-05-21 14:33:52,423 - DEBUG - Making request for OperationModel(name=PutObject) with params: {'url_path': '/sognane_backup_2026-05-21_14-33-52.zip', 'query_string': {}, 'method': 'PUT', 'headers': {'x-amz-sdk-checksum-algorithm': 'CRC32', 'User-Agent': 'Boto3/1.43.11 md/Botocore#1.43.11 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.14.3 md/pyimpl#CPython m/D,b,G,e,Z,N cfg/retry-mode#legacy Botocore/1.43.11', 'Expect': '100-continue', 'x-amz-checksum-crc32': 'dlW0Og=='}, 'body': <s3transfer.utils.ReadFileChunk object at 0x0000018773C4D160>, 'auth_path': '/mon-bucket/sognane_backup_2026-05-21_14-33-52.zip', 'url': 'http://localhost:4566/mon-bucket/sognane_backup_2026-05-21_14-33-52.zip', 'context': {'client_region': 'us-east-1', 'client_config': <botocore.config.Config object at 0x0000018773A45160>, 'has_streaming_input': True, 'auth_type': 'v4', 'unsigned_payload': None, 'auth_options': ['aws.auth#sigv4'], 's3_redirect': {'redirected': False, 'bucket': 'mon-bucket', 'params': {'Bucket': 'mon-bucket', 'Key': 'sognane_backup_2026-05-21_14-33-52.zip', 'Body': <s3transfer.utils.ReadFileChunk object at 0x0000018773C4D160>, 'ChecksumAlgorithm': 'CRC32'}}, 'input_params': {'Bucket': 'mon-bucket', 'Key': 'sognane_backup_2026-05-21_14-33-52.zip'}, 'signing': {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}, 'endpoint_properties': {'authSchemes': [{'disableDoubleEncoding': True, 'name': 'sigv4', 'signingName': 's3', 'signingRegion': 'us-east-1'}]}, 'checksum': {'request_algorithm': {'algorithm': 'crc32', 'in': 'header', 'name': 'x-amz-checksum-crc32'}}}}
+2026-05-21 14:33:52,428 - DEBUG - Event request-created.s3.PutObject: calling handler <function signal_not_transferring at 0x0000018772ACB110>
+2026-05-21 14:33:52,430 - DEBUG - Event request-created.s3.PutObject: calling handler <bound method RequestSigner.handler of <botocore.signers.RequestSigner object at 0x0000018773A45010>>
+2026-05-21 14:33:52,432 - DEBUG - Event choose-signer.s3.PutObject: calling handler <bound method ClientCreator._default_s3_presign_to_sigv2 of <botocore.client.ClientCreator object at 0x0000018773110AD0>>
+2026-05-21 14:33:52,435 - DEBUG - Event choose-signer.s3.PutObject: calling handler <function set_operation_specific_signer at 0x0000018772FDCE00>
+2026-05-21 14:33:52,436 - DEBUG - Event before-sign.s3.PutObject: calling handler <function remove_arn_from_signing_path at 0x0000018772FDFCC0>
+2026-05-21 14:33:52,437 - DEBUG - Event before-sign.s3.PutObject: calling handler <function _set_extra_headers_for_unsigned_request at 0x0000018772FE4510>
+2026-05-21 14:33:52,439 - DEBUG - Event before-sign.s3.PutObject: calling handler <bound method S3ExpressIdentityResolver.resolve_s3express_identity of <botocore.utils.S3ExpressIdentityResolver object at 0x0000018773A47380>>
+2026-05-21 14:33:52,448 - DEBUG - Calculating signature using v4 auth.
+2026-05-21 14:33:52,449 - DEBUG - CanonicalRequest:
+PUT
+/mon-bucket/sognane_backup_2026-05-21_14-33-52.zip
+
+host:localhost:4566
+x-amz-checksum-crc32:dlW0Og==
+x-amz-content-sha256:21c8091ac039cbcd26f30728b39e042b85cdbd23b868061766d6ec892d8878a4
+x-amz-date:20260521T143352Z
+x-amz-sdk-checksum-algorithm:CRC32
+
+host;x-amz-checksum-crc32;x-amz-content-sha256;x-amz-date;x-amz-sdk-checksum-algorithm
+21c8091ac039cbcd26f30728b39e042b85cdbd23b868061766d6ec892d8878a4
+2026-05-21 14:33:52,449 - DEBUG - StringToSign:
+AWS4-HMAC-SHA256
+20260521T143352Z
+20260521/us-east-1/s3/aws4_request
+6331c34272c3f32e90f31ad857396398de891eb257c60c45329a06cb497448b6
+2026-05-21 14:33:52,450 - DEBUG - Signature:
+d5f7c4db1cdb0cd917356dd0506c3553a7253dd6833d07432a6575a332e48318
+2026-05-21 14:33:52,450 - DEBUG - Event request-created.s3.PutObject: calling handler <bound method UserAgentString.rebuild_and_replace_user_agent_handler of <botocore.useragent.UserAgentString object at 0x0000018773C40050>>
+2026-05-21 14:33:52,451 - DEBUG - Event request-created.s3.PutObject: calling handler <function signal_transferring at 0x0000018772D0FED0>
+2026-05-21 14:33:52,451 - DEBUG - Event request-created.s3.PutObject: calling handler <function add_retry_headers at 0x0000018772FDFAB0>
+2026-05-21 14:33:52,452 - DEBUG - Sending http request: <AWSPreparedRequest stream_output=False, method=PUT, url=http://localhost:4566/mon-bucket/sognane_backup_2026-05-21_14-33-52.zip, headers={'x-amz-sdk-checksum-algorithm': b'CRC32', 'User-Agent': b'Boto3/1.43.11 md/Botocore#1.43.11 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.14.3 md/pyimpl#CPython m/D,U,b,G,e,Z,N cfg/retry-mode#legacy Botocore/1.43.11', 'Expect': b'100-continue', 'x-amz-checksum-crc32': b'dlW0Og==', 'X-Amz-Date': b'20260521T143352Z', 'X-Amz-Content-SHA256': b'21c8091ac039cbcd26f30728b39e042b85cdbd23b868061766d6ec892d8878a4', 'Authorization': b'AWS4-HMAC-SHA256 Credential=test/20260521/us-east-1/s3/aws4_request, SignedHeaders=host;x-amz-checksum-crc32;x-amz-content-sha256;x-amz-date;x-amz-sdk-checksum-algorithm, Signature=d5f7c4db1cdb0cd917356dd0506c3553a7253dd6833d07432a6575a332e48318', 'amz-sdk-invocation-id': b'79ea34e9-c49b-45b0-aeb3-2121c1e4e69d', 'amz-sdk-request': b'attempt=1', 'Content-Length': '410'}>
+2026-05-21 14:33:52,454 - DEBUG - Starting new HTTP connection (1): localhost:4566
+2026-05-21 14:33:52,478 - DEBUG - Waiting for 100 Continue response.
+2026-05-21 14:33:52,509 - DEBUG - 100 Continue response seen, now sending request body.
+2026-05-21 14:33:52,774 - DEBUG - http://localhost:4566 "PUT /mon-bucket/sognane_backup_2026-05-21_14-33-52.zip HTTP/1.1" 200 0
+2026-05-21 14:33:52,777 - DEBUG - Event before-parse.s3.PutObject: calling handler <function _handle_200_error at 0x0000018772FE41A0>
+2026-05-21 14:33:52,779 - DEBUG - Event before-parse.s3.PutObject: calling handler <function handle_expires_header at 0x0000018772FDFED0>
+2026-05-21 14:33:52,780 - DEBUG - Response headers: {'Content-Type': 'application/xml', 'ETag': '"4e387d30e2f8218798220d832229ae84"', 'x-amz-checksum-crc32': 'dlW0Og==', 'x-amz-server-side-encryption': 'AES256', 'x-amz-request-id': '109cd94e-7e06-4e89-8cc4-542d82bc74a6', 'x-amz-id-2': 's9lzHYrFp76ZVxRcpX9+5cjAnEH2ROuNkd2BHfIa6UkFVdtjf5mKR3/eTPFvsiP/XV/VLi31234=', 'Connection': 'close', 'Content-Length': '0', 'date': 'Thu, 21 May 2026 14:33:52 GMT', 'server': 'hypercorn-h11'}
+2026-05-21 14:33:52,781 - DEBUG - Response body:
+b''
+2026-05-21 14:33:52,782 - DEBUG - Event needs-retry.s3.PutObject: calling handler <function _update_status_code at 0x0000018772FE43B0>
+2026-05-21 14:33:52,782 - DEBUG - Event needs-retry.s3.PutObject: calling handler <botocore.retryhandler.RetryHandler object at 0x0000018773A470E0>
+2026-05-21 14:33:52,783 - DEBUG - No retry needed.
+2026-05-21 14:33:52,783 - DEBUG - Event needs-retry.s3.PutObject: calling handler <bound method S3RegionRedirectorv2.redirect_from_error of <botocore.utils.S3RegionRedirectorv2 object at 0x0000018773A47230>>
+2026-05-21 14:33:52,784 - DEBUG - Releasing acquire 0/None
+2026-05-21 14:33:52,799 - INFO - Pipeline complet - email à envoyer (non implémenté)
+2026-05-21 17:31:17,533 - DEBUG - Changing event name from creating-client-class.iot-data to creating-client-class.iot-data-plane
+2026-05-21 17:31:17,643 - DEBUG - Changing event name from before-call.apigateway to before-call.api-gateway
+2026-05-21 17:31:17,644 - DEBUG - Changing event name from request-created.machinelearning.Predict to request-created.machine-learning.Predict
+2026-05-21 17:31:17,647 - DEBUG - Changing event name from before-parameter-build.autoscaling.CreateLaunchConfiguration to before-parameter-build.auto-scaling.CreateLaunchConfiguration
+2026-05-21 17:31:17,651 - DEBUG - Changing event name from before-parameter-build.route53 to before-parameter-build.route-53
+2026-05-21 17:31:17,653 - DEBUG - Changing event name from request-created.cloudsearchdomain.Search to request-created.cloudsearch-domain.Search
+2026-05-21 17:31:17,655 - DEBUG - Changing event name from docs.*.autoscaling.CreateLaunchConfiguration.complete-section to docs.*.auto-scaling.CreateLaunchConfiguration.complete-section
+2026-05-21 17:31:17,664 - DEBUG - Changing event name from before-parameter-build.logs.CreateExportTask to before-parameter-build.cloudwatch-logs.CreateExportTask
+2026-05-21 17:31:17,668 - DEBUG - Changing event name from docs.*.logs.CreateExportTask.complete-section to docs.*.cloudwatch-logs.CreateExportTask.complete-section
+2026-05-21 17:31:17,669 - DEBUG - Changing event name from before-parameter-build.cloudsearchdomain.Search to before-parameter-build.cloudsearch-domain.Search
+2026-05-21 17:31:17,670 - DEBUG - Changing event name from docs.*.cloudsearchdomain.Search.complete-section to docs.*.cloudsearch-domain.Search.complete-section
+2026-05-21 17:31:17,924 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\endpoints.json
+2026-05-21 17:31:17,978 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\sdk-default-configuration.json
+2026-05-21 17:31:17,979 - DEBUG - Event choose-service-name: calling handler <function handle_service_name_alias at 0x000001A0B59FF480>
+2026-05-21 17:31:18,338 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.json.gz
+2026-05-21 17:31:18,377 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.sdk-extras.json
+2026-05-21 17:31:18,637 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\endpoint-rule-set-1.json.gz
+2026-05-21 17:31:18,690 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\partitions.json
+2026-05-21 17:31:18,695 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_post at 0x000001A0B591F060>
+2026-05-21 17:31:18,696 - DEBUG - Event creating-client-class.s3: calling handler <function lazy_call.<locals>._handler at 0x000001A0B5A96140>
+2026-05-21 17:31:18,713 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_url at 0x000001A0B591EDA0>
+2026-05-21 17:31:18,722 - DEBUG - Setting s3 timeout as (60, 60)
+2026-05-21 17:31:18,772 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\_retry.json
+2026-05-21 17:31:18,773 - DEBUG - Registering retry handlers for service: s3
+2026-05-21 17:31:18,773 - DEBUG - Registering S3 region redirector handler
+2026-05-21 17:31:18,774 - DEBUG - Registering S3Express Identity Resolver
+2026-05-21 17:31:18,775 - INFO - Pipeline de sauvegarde démarré
+2026-05-21 17:31:18,776 - INFO - Backup démarré sur le dossier source/
+2026-05-21 17:31:18,786 - INFO - Backup créé : F:\automation\backup_projet\backups\sognane_backup_2026-05-21_17-31-18.zip (0.40 KB)
+2026-05-21 17:32:43,296 - DEBUG - Changing event name from creating-client-class.iot-data to creating-client-class.iot-data-plane
+2026-05-21 17:32:43,300 - DEBUG - Changing event name from before-call.apigateway to before-call.api-gateway
+2026-05-21 17:32:43,302 - DEBUG - Changing event name from request-created.machinelearning.Predict to request-created.machine-learning.Predict
+2026-05-21 17:32:43,308 - DEBUG - Changing event name from before-parameter-build.autoscaling.CreateLaunchConfiguration to before-parameter-build.auto-scaling.CreateLaunchConfiguration
+2026-05-21 17:32:43,309 - DEBUG - Changing event name from before-parameter-build.route53 to before-parameter-build.route-53
+2026-05-21 17:32:43,311 - DEBUG - Changing event name from request-created.cloudsearchdomain.Search to request-created.cloudsearch-domain.Search
+2026-05-21 17:32:43,313 - DEBUG - Changing event name from docs.*.autoscaling.CreateLaunchConfiguration.complete-section to docs.*.auto-scaling.CreateLaunchConfiguration.complete-section
+2026-05-21 17:32:43,316 - DEBUG - Changing event name from before-parameter-build.logs.CreateExportTask to before-parameter-build.cloudwatch-logs.CreateExportTask
+2026-05-21 17:32:43,317 - DEBUG - Changing event name from docs.*.logs.CreateExportTask.complete-section to docs.*.cloudwatch-logs.CreateExportTask.complete-section
+2026-05-21 17:32:43,318 - DEBUG - Changing event name from before-parameter-build.cloudsearchdomain.Search to before-parameter-build.cloudsearch-domain.Search
+2026-05-21 17:32:43,318 - DEBUG - Changing event name from docs.*.cloudsearchdomain.Search.complete-section to docs.*.cloudsearch-domain.Search.complete-section
+2026-05-21 17:32:43,427 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\endpoints.json
+2026-05-21 17:32:43,460 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\sdk-default-configuration.json
+2026-05-21 17:32:43,464 - DEBUG - Event choose-service-name: calling handler <function handle_service_name_alias at 0x0000021EF6CDF480>
+2026-05-21 17:32:43,710 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.json.gz
+2026-05-21 17:32:43,759 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.sdk-extras.json
+2026-05-21 17:32:44,001 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\endpoint-rule-set-1.json.gz
+2026-05-21 17:32:44,012 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\partitions.json
+2026-05-21 17:32:44,016 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_post at 0x0000021EF6BFF060>
+2026-05-21 17:32:44,017 - DEBUG - Event creating-client-class.s3: calling handler <function lazy_call.<locals>._handler at 0x0000021EF6D76140>
+2026-05-21 17:32:44,033 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_url at 0x0000021EF6BFEDA0>
+2026-05-21 17:32:44,044 - DEBUG - Setting s3 timeout as (60, 60)
+2026-05-21 17:32:44,064 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\_retry.json
+2026-05-21 17:32:44,066 - DEBUG - Registering retry handlers for service: s3
+2026-05-21 17:32:44,067 - DEBUG - Registering S3 region redirector handler
+2026-05-21 17:32:44,078 - DEBUG - Registering S3Express Identity Resolver
+2026-05-21 17:32:44,080 - INFO - Pipeline de sauvegarde démarré
+2026-05-21 17:32:44,080 - INFO - Backup démarré sur le dossier source/
+2026-05-21 17:32:44,096 - INFO - Backup créé : F:\automation\backup_projet\backups\sognane_backup_2026-05-21_17-32-44.zip (0.40 KB)
+2026-05-21 17:32:44,097 - INFO - Démarrage upload - fichier: F:\automation\backup_projet\backups\sognane_backup_2026-05-21_17-32-44.zip
+2026-05-21 17:32:44,100 - DEBUG - Opting out of CRT Transfer Manager. Preferred client: auto, CRT available: False, Instance Optimized: False
+2026-05-21 17:32:44,109 - DEBUG - Using default client. pid: 8612, thread: 13956
+2026-05-21 17:32:44,111 - DEBUG - Acquiring 0
+2026-05-21 17:32:44,113 - DEBUG - UploadSubmissionTask(transfer_id=0, {'transfer_future': <s3transfer.futures.TransferFuture object at 0x0000021EF8982270>}) about to wait for the following futures []
+2026-05-21 17:32:44,113 - DEBUG - UploadSubmissionTask(transfer_id=0, {'transfer_future': <s3transfer.futures.TransferFuture object at 0x0000021EF8982270>}) done waiting for dependent futures
+2026-05-21 17:32:44,117 - DEBUG - Executing task UploadSubmissionTask(transfer_id=0, {'transfer_future': <s3transfer.futures.TransferFuture object at 0x0000021EF8982270>}) with kwargs {'client': <botocore.client.S3 object at 0x0000021EF824ABA0>, 'config': <boto3.s3.transfer.TransferConfig object at 0x0000021EF6E317F0>, 'osutil': <s3transfer.utils.OSUtils object at 0x0000021EF824AA50>, 'request_executor': <s3transfer.futures.BoundedExecutor object at 0x0000021EF8981A90>, 'transfer_future': <s3transfer.futures.TransferFuture object at 0x0000021EF8982270>}
+2026-05-21 17:32:44,131 - DEBUG - Submitting task PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_17-32-44.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) to executor <s3transfer.futures.BoundedExecutor object at 0x0000021EF8981A90> for transfer request: 0.
+2026-05-21 17:32:44,132 - DEBUG - Acquiring 0
+2026-05-21 17:32:44,133 - DEBUG - PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_17-32-44.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) about to wait for the following futures []
+2026-05-21 17:32:44,133 - DEBUG - Releasing acquire 0/None
+2026-05-21 17:32:44,134 - DEBUG - PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_17-32-44.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) done waiting for dependent futures
+2026-05-21 17:32:44,140 - DEBUG - Executing task PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_17-32-44.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) with kwargs {'client': <botocore.client.S3 object at 0x0000021EF824ABA0>, 'fileobj': <s3transfer.utils.ReadFileChunk object at 0x0000021EF8982E40>, 'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_17-32-44.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}
+2026-05-21 17:32:44,143 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function validate_ascii_metadata at 0x0000021EF6CFE2A0>
+2026-05-21 17:32:44,144 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function sse_md5 at 0x0000021EF6CFD430>
+2026-05-21 17:32:44,144 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function convert_body_to_file_like_object at 0x0000021EF6CFEDA0>
+2026-05-21 17:32:44,145 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function validate_bucket_name at 0x0000021EF6CFD380>
+2026-05-21 17:32:44,145 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function remove_bucket_from_url_paths_from_model at 0x0000021EF6CFFB60>
+2026-05-21 17:32:44,146 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <bound method S3RegionRedirectorv2.annotate_request_context of <botocore.utils.S3RegionRedirectorv2 object at 0x0000021EF8981010>>
+2026-05-21 17:32:44,146 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <bound method ClientCreator._inject_s3_input_parameters of <botocore.client.ClientCreator object at 0x0000021EF6E327B0>>
+2026-05-21 17:32:44,147 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function generate_idempotent_uuid at 0x0000021EF6CFD170>
+2026-05-21 17:32:44,147 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function _handle_request_validation_mode_member at 0x0000021EF6D04460>
+2026-05-21 17:32:44,148 - DEBUG - Event before-endpoint-resolution.s3: calling handler <function customize_endpoint_resolver_builtins at 0x0000021EF6CFFD70>
+2026-05-21 17:32:44,148 - DEBUG - Event before-endpoint-resolution.s3: calling handler <bound method S3RegionRedirectorv2.redirect_from_cache of <botocore.utils.S3RegionRedirectorv2 object at 0x0000021EF8981010>>
+2026-05-21 17:32:44,150 - DEBUG - Calling endpoint provider with parameters: {'Bucket': 'mon-bucket', 'Region': 'us-east-1', 'UseFIPS': False, 'UseDualStack': False, 'Endpoint': 'http://localhost:4566', 'ForcePathStyle': True, 'Accelerate': False, 'UseGlobalEndpoint': True, 'Key': 'sognane_backup_2026-05-21_17-32-44.zip', 'DisableMultiRegionAccessPoints': False, 'UseArnRegion': True, 'DisableS3ExpressSessionAuth': False}
+2026-05-21 17:32:44,158 - DEBUG - Endpoint provider result: http://localhost:4566/mon-bucket
+2026-05-21 17:32:44,158 - DEBUG - Selecting from endpoint provider's list of auth schemes: "sigv4". User selected auth scheme is: "None"
+2026-05-21 17:32:44,159 - DEBUG - Selected auth type "v4" as "v4" with signing context params: {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}
+2026-05-21 17:32:44,161 - DEBUG - Event before-call.s3.PutObject: calling handler <function add_expect_header at 0x0000021EF6CFD7A0>
+2026-05-21 17:32:44,162 - DEBUG - Adding expect 100 continue header to request.
+2026-05-21 17:32:44,162 - DEBUG - Event before-call.s3.PutObject: calling handler <bound method S3ExpressIdentityResolver.apply_signing_cache_key of <botocore.utils.S3ExpressIdentityResolver object at 0x0000021EF8981160>>
+2026-05-21 17:32:44,163 - DEBUG - Event before-call.s3.PutObject: calling handler <function add_recursion_detection_header at 0x0000021EF6CDF5E0>
+2026-05-21 17:32:44,163 - DEBUG - Event before-call.s3.PutObject: calling handler <function inject_api_version_header_if_needed at 0x0000021EF6CFEF00>
+2026-05-21 17:32:44,166 - DEBUG - Making request for OperationModel(name=PutObject) with params: {'url_path': '/sognane_backup_2026-05-21_17-32-44.zip', 'query_string': {}, 'method': 'PUT', 'headers': {'x-amz-sdk-checksum-algorithm': 'CRC32', 'User-Agent': 'Boto3/1.43.11 md/Botocore#1.43.11 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.14.3 md/pyimpl#CPython m/e,b,G,N,Z,D cfg/retry-mode#legacy Botocore/1.43.11', 'Expect': '100-continue', 'x-amz-checksum-crc32': 'dlW0Og=='}, 'body': <s3transfer.utils.ReadFileChunk object at 0x0000021EF8982E40>, 'auth_path': '/mon-bucket/sognane_backup_2026-05-21_17-32-44.zip', 'url': 'http://localhost:4566/mon-bucket/sognane_backup_2026-05-21_17-32-44.zip', 'context': {'client_region': 'us-east-1', 'client_config': <botocore.config.Config object at 0x0000021EF824AE40>, 'has_streaming_input': True, 'auth_type': 'v4', 'unsigned_payload': None, 'auth_options': ['aws.auth#sigv4'], 's3_redirect': {'redirected': False, 'bucket': 'mon-bucket', 'params': {'Bucket': 'mon-bucket', 'Key': 'sognane_backup_2026-05-21_17-32-44.zip', 'Body': <s3transfer.utils.ReadFileChunk object at 0x0000021EF8982E40>, 'ChecksumAlgorithm': 'CRC32'}}, 'input_params': {'Bucket': 'mon-bucket', 'Key': 'sognane_backup_2026-05-21_17-32-44.zip'}, 'signing': {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}, 'endpoint_properties': {'authSchemes': [{'disableDoubleEncoding': True, 'name': 'sigv4', 'signingName': 's3', 'signingRegion': 'us-east-1'}]}, 'checksum': {'request_algorithm': {'algorithm': 'crc32', 'in': 'header', 'name': 'x-amz-checksum-crc32'}}}}
+2026-05-21 17:32:44,174 - DEBUG - Event request-created.s3.PutObject: calling handler <function signal_not_transferring at 0x0000021EF6883110>
+2026-05-21 17:32:44,176 - DEBUG - Event request-created.s3.PutObject: calling handler <bound method RequestSigner.handler of <botocore.signers.RequestSigner object at 0x0000021EF824ACF0>>
+2026-05-21 17:32:44,177 - DEBUG - Event choose-signer.s3.PutObject: calling handler <bound method ClientCreator._default_s3_presign_to_sigv2 of <botocore.client.ClientCreator object at 0x0000021EF6E327B0>>
+2026-05-21 17:32:44,177 - DEBUG - Event choose-signer.s3.PutObject: calling handler <function set_operation_specific_signer at 0x0000021EF6CFCE00>
+2026-05-21 17:32:44,178 - DEBUG - Event before-sign.s3.PutObject: calling handler <function remove_arn_from_signing_path at 0x0000021EF6CFFCC0>
+2026-05-21 17:32:44,178 - DEBUG - Event before-sign.s3.PutObject: calling handler <function _set_extra_headers_for_unsigned_request at 0x0000021EF6D04510>
+2026-05-21 17:32:44,179 - DEBUG - Event before-sign.s3.PutObject: calling handler <bound method S3ExpressIdentityResolver.resolve_s3express_identity of <botocore.utils.S3ExpressIdentityResolver object at 0x0000021EF8981160>>
+2026-05-21 17:32:44,180 - DEBUG - Calculating signature using v4 auth.
+2026-05-21 17:32:44,181 - DEBUG - CanonicalRequest:
+PUT
+/mon-bucket/sognane_backup_2026-05-21_17-32-44.zip
+
+host:localhost:4566
+x-amz-checksum-crc32:dlW0Og==
+x-amz-content-sha256:21c8091ac039cbcd26f30728b39e042b85cdbd23b868061766d6ec892d8878a4
+x-amz-date:20260521T173244Z
+x-amz-sdk-checksum-algorithm:CRC32
+
+host;x-amz-checksum-crc32;x-amz-content-sha256;x-amz-date;x-amz-sdk-checksum-algorithm
+21c8091ac039cbcd26f30728b39e042b85cdbd23b868061766d6ec892d8878a4
+2026-05-21 17:32:44,181 - DEBUG - StringToSign:
+AWS4-HMAC-SHA256
+20260521T173244Z
+20260521/us-east-1/s3/aws4_request
+80bedf247249133c312362b2472ba5413dce45aa1ceffa5478045d877f92f4e3
+2026-05-21 17:32:44,182 - DEBUG - Signature:
+b6cbcf52bd71ddaefa212b6569a2ce19b01cea0322515a09031afd0c41f06490
+2026-05-21 17:32:44,182 - DEBUG - Event request-created.s3.PutObject: calling handler <bound method UserAgentString.rebuild_and_replace_user_agent_handler of <botocore.useragent.UserAgentString object at 0x0000021EF87B9A90>>
+2026-05-21 17:32:44,183 - DEBUG - Event request-created.s3.PutObject: calling handler <function signal_transferring at 0x0000021EF6A37ED0>
+2026-05-21 17:32:44,184 - DEBUG - Event request-created.s3.PutObject: calling handler <function add_retry_headers at 0x0000021EF6CFFAB0>
+2026-05-21 17:32:44,188 - DEBUG - Sending http request: <AWSPreparedRequest stream_output=False, method=PUT, url=http://localhost:4566/mon-bucket/sognane_backup_2026-05-21_17-32-44.zip, headers={'x-amz-sdk-checksum-algorithm': b'CRC32', 'User-Agent': b'Boto3/1.43.11 md/Botocore#1.43.11 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.14.3 md/pyimpl#CPython m/e,b,G,N,Z,U,D cfg/retry-mode#legacy Botocore/1.43.11', 'Expect': b'100-continue', 'x-amz-checksum-crc32': b'dlW0Og==', 'X-Amz-Date': b'20260521T173244Z', 'X-Amz-Content-SHA256': b'21c8091ac039cbcd26f30728b39e042b85cdbd23b868061766d6ec892d8878a4', 'Authorization': b'AWS4-HMAC-SHA256 Credential=test/20260521/us-east-1/s3/aws4_request, SignedHeaders=host;x-amz-checksum-crc32;x-amz-content-sha256;x-amz-date;x-amz-sdk-checksum-algorithm, Signature=b6cbcf52bd71ddaefa212b6569a2ce19b01cea0322515a09031afd0c41f06490', 'amz-sdk-invocation-id': b'e71942f6-a18f-4d52-9c47-f447b3d03fb8', 'amz-sdk-request': b'attempt=1', 'Content-Length': '410'}>
+2026-05-21 17:32:44,192 - DEBUG - Starting new HTTP connection (1): localhost:4566
+2026-05-21 17:32:44,232 - DEBUG - Waiting for 100 Continue response.
+2026-05-21 17:32:44,300 - DEBUG - 100 Continue response seen, now sending request body.
+2026-05-21 17:32:44,395 - DEBUG - http://localhost:4566 "PUT /mon-bucket/sognane_backup_2026-05-21_17-32-44.zip HTTP/1.1" 200 0
+2026-05-21 17:32:44,396 - DEBUG - Event before-parse.s3.PutObject: calling handler <function _handle_200_error at 0x0000021EF6D041A0>
+2026-05-21 17:32:44,396 - DEBUG - Event before-parse.s3.PutObject: calling handler <function handle_expires_header at 0x0000021EF6CFFED0>
+2026-05-21 17:32:44,397 - DEBUG - Response headers: {'Content-Type': 'application/xml', 'ETag': '"4e387d30e2f8218798220d832229ae84"', 'x-amz-checksum-crc32': 'dlW0Og==', 'x-amz-server-side-encryption': 'AES256', 'x-amz-request-id': '1cbc5e6a-32fe-4e5e-a9d2-9bbcb71708c2', 'x-amz-id-2': 's9lzHYrFp76ZVxRcpX9+5cjAnEH2ROuNkd2BHfIa6UkFVdtjf5mKR3/eTPFvsiP/XV/VLi31234=', 'Connection': 'close', 'Content-Length': '0', 'date': 'Thu, 21 May 2026 17:32:44 GMT', 'server': 'hypercorn-h11'}
+2026-05-21 17:32:44,397 - DEBUG - Response body:
+b''
+2026-05-21 17:32:44,399 - DEBUG - Event needs-retry.s3.PutObject: calling handler <function _update_status_code at 0x0000021EF6D043B0>
+2026-05-21 17:32:44,403 - DEBUG - Event needs-retry.s3.PutObject: calling handler <botocore.retryhandler.RetryHandler object at 0x0000021EF8980EC0>
+2026-05-21 17:32:44,403 - DEBUG - No retry needed.
+2026-05-21 17:32:44,404 - DEBUG - Event needs-retry.s3.PutObject: calling handler <bound method S3RegionRedirectorv2.redirect_from_error of <botocore.utils.S3RegionRedirectorv2 object at 0x0000021EF8981010>>
+2026-05-21 17:32:44,405 - DEBUG - Releasing acquire 0/None
+2026-05-21 17:32:44,497 - INFO - Pipeline complet - email à envoyer (non implémenté)
+2026-05-21 17:32:44,497 - INFO - Pipeline de sauvegarde terminé
+2026-05-21 17:35:21,026 - DEBUG - Changing event name from creating-client-class.iot-data to creating-client-class.iot-data-plane
+2026-05-21 17:35:21,030 - DEBUG - Changing event name from before-call.apigateway to before-call.api-gateway
+2026-05-21 17:35:21,032 - DEBUG - Changing event name from request-created.machinelearning.Predict to request-created.machine-learning.Predict
+2026-05-21 17:35:21,039 - DEBUG - Changing event name from before-parameter-build.autoscaling.CreateLaunchConfiguration to before-parameter-build.auto-scaling.CreateLaunchConfiguration
+2026-05-21 17:35:21,042 - DEBUG - Changing event name from before-parameter-build.route53 to before-parameter-build.route-53
+2026-05-21 17:35:21,044 - DEBUG - Changing event name from request-created.cloudsearchdomain.Search to request-created.cloudsearch-domain.Search
+2026-05-21 17:35:21,047 - DEBUG - Changing event name from docs.*.autoscaling.CreateLaunchConfiguration.complete-section to docs.*.auto-scaling.CreateLaunchConfiguration.complete-section
+2026-05-21 17:35:21,064 - DEBUG - Changing event name from before-parameter-build.logs.CreateExportTask to before-parameter-build.cloudwatch-logs.CreateExportTask
+2026-05-21 17:35:21,065 - DEBUG - Changing event name from docs.*.logs.CreateExportTask.complete-section to docs.*.cloudwatch-logs.CreateExportTask.complete-section
+2026-05-21 17:35:21,066 - DEBUG - Changing event name from before-parameter-build.cloudsearchdomain.Search to before-parameter-build.cloudsearch-domain.Search
+2026-05-21 17:35:21,066 - DEBUG - Changing event name from docs.*.cloudsearchdomain.Search.complete-section to docs.*.cloudsearch-domain.Search.complete-section
+2026-05-21 17:35:21,269 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\endpoints.json
+2026-05-21 17:35:21,299 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\sdk-default-configuration.json
+2026-05-21 17:35:21,299 - DEBUG - Event choose-service-name: calling handler <function handle_service_name_alias at 0x000002786E3FF480>
+2026-05-21 17:35:21,458 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.json.gz
+2026-05-21 17:35:21,494 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.sdk-extras.json
+2026-05-21 17:35:21,809 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\endpoint-rule-set-1.json.gz
+2026-05-21 17:35:21,816 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\partitions.json
+2026-05-21 17:35:21,820 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_post at 0x000002786E31F060>
+2026-05-21 17:35:21,826 - DEBUG - Event creating-client-class.s3: calling handler <function lazy_call.<locals>._handler at 0x000002786E496140>
+2026-05-21 17:35:21,834 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_url at 0x000002786E31EDA0>
+2026-05-21 17:35:21,844 - DEBUG - Setting s3 timeout as (60, 60)
+2026-05-21 17:35:21,849 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\_retry.json
+2026-05-21 17:35:21,851 - DEBUG - Registering retry handlers for service: s3
+2026-05-21 17:35:21,851 - DEBUG - Registering S3 region redirector handler
+2026-05-21 17:35:21,852 - DEBUG - Registering S3Express Identity Resolver
+2026-05-21 17:35:21,853 - INFO - Pipeline de sauvegarde démarré
+2026-05-21 17:35:21,853 - INFO - Backup démarré sur le dossier source/
+2026-05-21 17:35:21,898 - INFO - Backup créé : F:\automation\backup_projet\backups\sognane_backup_2026-05-21_17-35-21.zip (0.40 KB)
+2026-05-21 17:36:56,955 - DEBUG - Changing event name from creating-client-class.iot-data to creating-client-class.iot-data-plane
+2026-05-21 17:36:56,961 - DEBUG - Changing event name from before-call.apigateway to before-call.api-gateway
+2026-05-21 17:36:56,964 - DEBUG - Changing event name from request-created.machinelearning.Predict to request-created.machine-learning.Predict
+2026-05-21 17:36:56,978 - DEBUG - Changing event name from before-parameter-build.autoscaling.CreateLaunchConfiguration to before-parameter-build.auto-scaling.CreateLaunchConfiguration
+2026-05-21 17:36:56,979 - DEBUG - Changing event name from before-parameter-build.route53 to before-parameter-build.route-53
+2026-05-21 17:36:56,980 - DEBUG - Changing event name from request-created.cloudsearchdomain.Search to request-created.cloudsearch-domain.Search
+2026-05-21 17:36:56,986 - DEBUG - Changing event name from docs.*.autoscaling.CreateLaunchConfiguration.complete-section to docs.*.auto-scaling.CreateLaunchConfiguration.complete-section
+2026-05-21 17:36:56,996 - DEBUG - Changing event name from before-parameter-build.logs.CreateExportTask to before-parameter-build.cloudwatch-logs.CreateExportTask
+2026-05-21 17:36:56,997 - DEBUG - Changing event name from docs.*.logs.CreateExportTask.complete-section to docs.*.cloudwatch-logs.CreateExportTask.complete-section
+2026-05-21 17:36:56,998 - DEBUG - Changing event name from before-parameter-build.cloudsearchdomain.Search to before-parameter-build.cloudsearch-domain.Search
+2026-05-21 17:36:57,002 - DEBUG - Changing event name from docs.*.cloudsearchdomain.Search.complete-section to docs.*.cloudsearch-domain.Search.complete-section
+2026-05-21 17:36:57,265 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\endpoints.json
+2026-05-21 17:36:57,303 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\sdk-default-configuration.json
+2026-05-21 17:36:57,304 - DEBUG - Event choose-service-name: calling handler <function handle_service_name_alias at 0x000001AB7818F480>
+2026-05-21 17:36:57,504 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.json.gz
+2026-05-21 17:36:57,528 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\service-2.sdk-extras.json
+2026-05-21 17:36:57,758 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\s3\2006-03-01\endpoint-rule-set-1.json.gz
+2026-05-21 17:36:57,768 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\partitions.json
+2026-05-21 17:36:57,773 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_post at 0x000001AB780AF060>
+2026-05-21 17:36:57,773 - DEBUG - Event creating-client-class.s3: calling handler <function lazy_call.<locals>._handler at 0x000001AB78226140>
+2026-05-21 17:36:57,796 - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_url at 0x000001AB780AEDA0>
+2026-05-21 17:36:57,808 - DEBUG - Setting s3 timeout as (60, 60)
+2026-05-21 17:36:57,835 - DEBUG - Loading JSON file: C:\Users\HP\AppData\Roaming\Python\Python314\site-packages\botocore\data\_retry.json
+2026-05-21 17:36:57,837 - DEBUG - Registering retry handlers for service: s3
+2026-05-21 17:36:57,838 - DEBUG - Registering S3 region redirector handler
+2026-05-21 17:36:57,839 - DEBUG - Registering S3Express Identity Resolver
+2026-05-21 17:36:57,839 - INFO - Pipeline de sauvegarde démarré
+2026-05-21 17:36:57,840 - INFO - Backup démarré sur le dossier source/
+2026-05-21 17:36:57,857 - INFO - Backup créé : F:\automation\backup_projet\backups\sognane_backup_2026-05-21_17-36-57.zip (0.40 KB)
+2026-05-21 17:36:57,858 - INFO - Démarrage upload - fichier: F:\automation\backup_projet\backups\sognane_backup_2026-05-21_17-36-57.zip
+2026-05-21 17:36:57,860 - DEBUG - Opting out of CRT Transfer Manager. Preferred client: auto, CRT available: False, Instance Optimized: False
+2026-05-21 17:36:57,862 - DEBUG - Using default client. pid: 14068, thread: 2880
+2026-05-21 17:36:57,867 - DEBUG - Acquiring 0
+2026-05-21 17:36:57,871 - DEBUG - UploadSubmissionTask(transfer_id=0, {'transfer_future': <s3transfer.futures.TransferFuture object at 0x000001AB79E62270>}) about to wait for the following futures []
+2026-05-21 17:36:57,872 - DEBUG - UploadSubmissionTask(transfer_id=0, {'transfer_future': <s3transfer.futures.TransferFuture object at 0x000001AB79E62270>}) done waiting for dependent futures
+2026-05-21 17:36:57,874 - DEBUG - Executing task UploadSubmissionTask(transfer_id=0, {'transfer_future': <s3transfer.futures.TransferFuture object at 0x000001AB79E62270>}) with kwargs {'client': <botocore.client.S3 object at 0x000001AB7982ABA0>, 'config': <boto3.s3.transfer.TransferConfig object at 0x000001AB782FD7F0>, 'osutil': <s3transfer.utils.OSUtils object at 0x000001AB7982AA50>, 'request_executor': <s3transfer.futures.BoundedExecutor object at 0x000001AB79E61A90>, 'transfer_future': <s3transfer.futures.TransferFuture object at 0x000001AB79E62270>}
+2026-05-21 17:36:57,875 - DEBUG - Submitting task PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_17-36-57.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) to executor <s3transfer.futures.BoundedExecutor object at 0x000001AB79E61A90> for transfer request: 0.
+2026-05-21 17:36:57,879 - DEBUG - Acquiring 0
+2026-05-21 17:36:57,885 - DEBUG - PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_17-36-57.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) about to wait for the following futures []
+2026-05-21 17:36:57,885 - DEBUG - Releasing acquire 0/None
+2026-05-21 17:36:57,886 - DEBUG - PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_17-36-57.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) done waiting for dependent futures
+2026-05-21 17:36:57,889 - DEBUG - Executing task PutObjectTask(transfer_id=0, {'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_17-36-57.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}) with kwargs {'client': <botocore.client.S3 object at 0x000001AB7982ABA0>, 'fileobj': <s3transfer.utils.ReadFileChunk object at 0x000001AB79E62E40>, 'bucket': 'mon-bucket', 'key': 'sognane_backup_2026-05-21_17-36-57.zip', 'extra_args': {'ChecksumAlgorithm': 'CRC32'}}
+2026-05-21 17:36:57,890 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function validate_ascii_metadata at 0x000001AB781AE2A0>
+2026-05-21 17:36:57,891 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function sse_md5 at 0x000001AB781AD430>
+2026-05-21 17:36:57,891 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function convert_body_to_file_like_object at 0x000001AB781AEDA0>
+2026-05-21 17:36:57,894 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function validate_bucket_name at 0x000001AB781AD380>
+2026-05-21 17:36:57,896 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function remove_bucket_from_url_paths_from_model at 0x000001AB781AFB60>
+2026-05-21 17:36:57,899 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <bound method S3RegionRedirectorv2.annotate_request_context of <botocore.utils.S3RegionRedirectorv2 object at 0x000001AB79E61010>>
+2026-05-21 17:36:57,902 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <bound method ClientCreator._inject_s3_input_parameters of <botocore.client.ClientCreator object at 0x000001AB782FE7B0>>
+2026-05-21 17:36:57,903 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function generate_idempotent_uuid at 0x000001AB781AD170>
+2026-05-21 17:36:57,904 - DEBUG - Event before-parameter-build.s3.PutObject: calling handler <function _handle_request_validation_mode_member at 0x000001AB781B4460>
+2026-05-21 17:36:57,905 - DEBUG - Event before-endpoint-resolution.s3: calling handler <function customize_endpoint_resolver_builtins at 0x000001AB781AFD70>
+2026-05-21 17:36:57,906 - DEBUG - Event before-endpoint-resolution.s3: calling handler <bound method S3RegionRedirectorv2.redirect_from_cache of <botocore.utils.S3RegionRedirectorv2 object at 0x000001AB79E61010>>
+2026-05-21 17:36:57,908 - DEBUG - Calling endpoint provider with parameters: {'Bucket': 'mon-bucket', 'Region': 'us-east-1', 'UseFIPS': False, 'UseDualStack': False, 'Endpoint': 'http://localhost:4566', 'ForcePathStyle': True, 'Accelerate': False, 'UseGlobalEndpoint': True, 'Key': 'sognane_backup_2026-05-21_17-36-57.zip', 'DisableMultiRegionAccessPoints': False, 'UseArnRegion': True, 'DisableS3ExpressSessionAuth': False}
+2026-05-21 17:36:57,912 - DEBUG - Endpoint provider result: http://localhost:4566/mon-bucket
+2026-05-21 17:36:57,918 - DEBUG - Selecting from endpoint provider's list of auth schemes: "sigv4". User selected auth scheme is: "None"
+2026-05-21 17:36:57,919 - DEBUG - Selected auth type "v4" as "v4" with signing context params: {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}
+2026-05-21 17:36:57,969 - DEBUG - Event before-call.s3.PutObject: calling handler <function add_expect_header at 0x000001AB781AD7A0>
+2026-05-21 17:36:57,974 - DEBUG - Adding expect 100 continue header to request.
+2026-05-21 17:36:57,975 - DEBUG - Event before-call.s3.PutObject: calling handler <bound method S3ExpressIdentityResolver.apply_signing_cache_key of <botocore.utils.S3ExpressIdentityResolver object at 0x000001AB79E61160>>
+2026-05-21 17:36:57,976 - DEBUG - Event before-call.s3.PutObject: calling handler <function add_recursion_detection_header at 0x000001AB7818F5E0>
+2026-05-21 17:36:57,977 - DEBUG - Event before-call.s3.PutObject: calling handler <function inject_api_version_header_if_needed at 0x000001AB781AEF00>
+2026-05-21 17:36:57,986 - DEBUG - Making request for OperationModel(name=PutObject) with params: {'url_path': '/sognane_backup_2026-05-21_17-36-57.zip', 'query_string': {}, 'method': 'PUT', 'headers': {'x-amz-sdk-checksum-algorithm': 'CRC32', 'User-Agent': 'Boto3/1.43.11 md/Botocore#1.43.11 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.14.3 md/pyimpl#CPython m/G,b,Z,D,N,e cfg/retry-mode#legacy Botocore/1.43.11', 'Expect': '100-continue', 'x-amz-checksum-crc32': 'dlW0Og=='}, 'body': <s3transfer.utils.ReadFileChunk object at 0x000001AB79E62E40>, 'auth_path': '/mon-bucket/sognane_backup_2026-05-21_17-36-57.zip', 'url': 'http://localhost:4566/mon-bucket/sognane_backup_2026-05-21_17-36-57.zip', 'context': {'client_region': 'us-east-1', 'client_config': <botocore.config.Config object at 0x000001AB7982AE40>, 'has_streaming_input': True, 'auth_type': 'v4', 'unsigned_payload': None, 'auth_options': ['aws.auth#sigv4'], 's3_redirect': {'redirected': False, 'bucket': 'mon-bucket', 'params': {'Bucket': 'mon-bucket', 'Key': 'sognane_backup_2026-05-21_17-36-57.zip', 'Body': <s3transfer.utils.ReadFileChunk object at 0x000001AB79E62E40>, 'ChecksumAlgorithm': 'CRC32'}}, 'input_params': {'Bucket': 'mon-bucket', 'Key': 'sognane_backup_2026-05-21_17-36-57.zip'}, 'signing': {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}, 'endpoint_properties': {'authSchemes': [{'disableDoubleEncoding': True, 'name': 'sigv4', 'signingName': 's3', 'signingRegion': 'us-east-1'}]}, 'checksum': {'request_algorithm': {'algorithm': 'crc32', 'in': 'header', 'name': 'x-amz-checksum-crc32'}}}}
+2026-05-21 17:36:57,989 - DEBUG - Event request-created.s3.PutObject: calling handler <function signal_not_transferring at 0x000001AB77D33110>
+2026-05-21 17:36:57,991 - DEBUG - Event request-created.s3.PutObject: calling handler <bound method RequestSigner.handler of <botocore.signers.RequestSigner object at 0x000001AB7982ACF0>>
+2026-05-21 17:36:57,995 - DEBUG - Event choose-signer.s3.PutObject: calling handler <bound method ClientCreator._default_s3_presign_to_sigv2 of <botocore.client.ClientCreator object at 0x000001AB782FE7B0>>
+2026-05-21 17:36:57,995 - DEBUG - Event choose-signer.s3.PutObject: calling handler <function set_operation_specific_signer at 0x000001AB781ACE00>
+2026-05-21 17:36:57,996 - DEBUG - Event before-sign.s3.PutObject: calling handler <function remove_arn_from_signing_path at 0x000001AB781AFCC0>
+2026-05-21 17:36:57,997 - DEBUG - Event before-sign.s3.PutObject: calling handler <function _set_extra_headers_for_unsigned_request at 0x000001AB781B4510>
+2026-05-21 17:36:58,001 - DEBUG - Event before-sign.s3.PutObject: calling handler <bound method S3ExpressIdentityResolver.resolve_s3express_identity of <botocore.utils.S3ExpressIdentityResolver object at 0x000001AB79E61160>>
+2026-05-21 17:36:58,003 - DEBUG - Calculating signature using v4 auth.
+2026-05-21 17:36:58,003 - DEBUG - CanonicalRequest:
+PUT
+/mon-bucket/sognane_backup_2026-05-21_17-36-57.zip
+
+host:localhost:4566
+x-amz-checksum-crc32:dlW0Og==
+x-amz-content-sha256:21c8091ac039cbcd26f30728b39e042b85cdbd23b868061766d6ec892d8878a4
+x-amz-date:20260521T173658Z
+x-amz-sdk-checksum-algorithm:CRC32
+
+host;x-amz-checksum-crc32;x-amz-content-sha256;x-amz-date;x-amz-sdk-checksum-algorithm
+21c8091ac039cbcd26f30728b39e042b85cdbd23b868061766d6ec892d8878a4
+2026-05-21 17:36:58,004 - DEBUG - StringToSign:
+AWS4-HMAC-SHA256
+20260521T173658Z
+20260521/us-east-1/s3/aws4_request
+60911e53eca6fc5240450d31491967c5f5f587c07e9953c65b2695c0c533e54e
+2026-05-21 17:36:58,005 - DEBUG - Signature:
+1b7f326f2513ed7da9ff020f5c5b497d7e3beae75a2f3f669602041e8aea4947
+2026-05-21 17:36:58,005 - DEBUG - Event request-created.s3.PutObject: calling handler <bound method UserAgentString.rebuild_and_replace_user_agent_handler of <botocore.useragent.UserAgentString object at 0x000001AB79C99A90>>
+2026-05-21 17:36:58,006 - DEBUG - Event request-created.s3.PutObject: calling handler <function signal_transferring at 0x000001AB77EE7ED0>
+2026-05-21 17:36:58,007 - DEBUG - Event request-created.s3.PutObject: calling handler <function add_retry_headers at 0x000001AB781AFAB0>
+2026-05-21 17:36:58,010 - DEBUG - Sending http request: <AWSPreparedRequest stream_output=False, method=PUT, url=http://localhost:4566/mon-bucket/sognane_backup_2026-05-21_17-36-57.zip, headers={'x-amz-sdk-checksum-algorithm': b'CRC32', 'User-Agent': b'Boto3/1.43.11 md/Botocore#1.43.11 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.14.3 md/pyimpl#CPython m/G,b,U,Z,D,N,e cfg/retry-mode#legacy Botocore/1.43.11', 'Expect': b'100-continue', 'x-amz-checksum-crc32': b'dlW0Og==', 'X-Amz-Date': b'20260521T173658Z', 'X-Amz-Content-SHA256': b'21c8091ac039cbcd26f30728b39e042b85cdbd23b868061766d6ec892d8878a4', 'Authorization': b'AWS4-HMAC-SHA256 Credential=test/20260521/us-east-1/s3/aws4_request, SignedHeaders=host;x-amz-checksum-crc32;x-amz-content-sha256;x-amz-date;x-amz-sdk-checksum-algorithm, Signature=1b7f326f2513ed7da9ff020f5c5b497d7e3beae75a2f3f669602041e8aea4947', 'amz-sdk-invocation-id': b'd40ca385-aad1-4777-961a-50c86f45e2dd', 'amz-sdk-request': b'attempt=1', 'Content-Length': '410'}>
+2026-05-21 17:36:58,018 - DEBUG - Starting new HTTP connection (1): localhost:4566
+2026-05-21 17:36:58,044 - DEBUG - Waiting for 100 Continue response.
+2026-05-21 17:36:58,078 - DEBUG - 100 Continue response seen, now sending request body.
+2026-05-21 17:36:58,100 - DEBUG - http://localhost:4566 "PUT /mon-bucket/sognane_backup_2026-05-21_17-36-57.zip HTTP/1.1" 200 0
+2026-05-21 17:36:58,104 - DEBUG - Event before-parse.s3.PutObject: calling handler <function _handle_200_error at 0x000001AB781B41A0>
+2026-05-21 17:36:58,105 - DEBUG - Event before-parse.s3.PutObject: calling handler <function handle_expires_header at 0x000001AB781AFED0>
+2026-05-21 17:36:58,107 - DEBUG - Response headers: {'Content-Type': 'application/xml', 'ETag': '"4e387d30e2f8218798220d832229ae84"', 'x-amz-checksum-crc32': 'dlW0Og==', 'x-amz-server-side-encryption': 'AES256', 'x-amz-request-id': '3e3f2077-a86e-44ba-a9df-ab96a43ce5c9', 'x-amz-id-2': 's9lzHYrFp76ZVxRcpX9+5cjAnEH2ROuNkd2BHfIa6UkFVdtjf5mKR3/eTPFvsiP/XV/VLi31234=', 'Connection': 'close', 'Content-Length': '0', 'date': 'Thu, 21 May 2026 17:36:58 GMT', 'server': 'hypercorn-h11'}
+2026-05-21 17:36:58,108 - DEBUG - Response body:
+b''
+2026-05-21 17:36:58,111 - DEBUG - Event needs-retry.s3.PutObject: calling handler <function _update_status_code at 0x000001AB781B43B0>
+2026-05-21 17:36:58,111 - DEBUG - Event needs-retry.s3.PutObject: calling handler <botocore.retryhandler.RetryHandler object at 0x000001AB79E60EC0>
+2026-05-21 17:36:58,112 - DEBUG - No retry needed.
+2026-05-21 17:36:58,113 - DEBUG - Event needs-retry.s3.PutObject: calling handler <bound method S3RegionRedirectorv2.redirect_from_error of <botocore.utils.S3RegionRedirectorv2 object at 0x000001AB79E61010>>
+2026-05-21 17:36:58,114 - DEBUG - Releasing acquire 0/None
+2026-05-21 17:36:58,140 - INFO - Préparation du rapport email...
+2026-05-21 17:37:00,881 - INFO - Email envoyé à sognanendiaga0@gmail.com
+2026-05-21 17:37:00,962 - INFO - Pipeline de sauvegarde terminé
